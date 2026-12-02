@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
@@ -72,6 +73,18 @@ def _usage(message: AIMessage) -> tuple[int, int, int, int]:
     return uncached, cached_read, cache_write, output_tokens
 
 
+def cache_refresh_enabled() -> bool:
+    """`OBS_OPENAI_CACHE=refresh` ignora el cache leído para medir latencia real.
+
+    La llamada pasa igual por reserva y ledger, y el resultado reemplaza la entrada
+    del cache, así que una corrida posterior vuelve a ser gratuita.
+    """
+    mode = os.getenv("OBS_OPENAI_CACHE", "use").strip().lower()
+    if mode not in {"use", "refresh"}:
+        raise ValueError("OBS_OPENAI_CACHE debe ser 'use' o 'refresh'.")
+    return mode == "refresh"
+
+
 def budgeted_openai_chat(
     messages: list[BaseMessage],
     *,
@@ -91,7 +104,7 @@ def budgeted_openai_chat(
     root = Path(cache_root or ARTIFACTS_ROOT / "cache" / "openai")
     cache_path = root / f"{digest}.json"
     with file_lock(cache_path.with_suffix(".lock")):
-        if cache_path.exists():
+        if cache_path.exists() and not cache_refresh_enabled():
             cached = json.loads(cache_path.read_text(encoding="utf-8"))
             return CachedChatResult(**{**cached, "cache_hit": True})
         ledger = OpenAILedger()

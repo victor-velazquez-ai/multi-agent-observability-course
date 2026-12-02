@@ -17,12 +17,19 @@ ALLOWED_HOSTS = {"us.cloud.langfuse.com", "smith.langchain.com"}
 
 
 def main() -> None:
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--only", nargs="*", help="lesson_id a recapturar; por defecto todas")
+    args = parser.parse_args()
     if not EDGE.exists():
         raise SystemExit(f"Edge instalado no encontrado: {EDGE}")
     source = ARTIFACTS_ROOT / "vendor-exports" / "trace-urls.json"
     if not source.exists():
         raise SystemExit("Falta artifacts/vendor-exports/trace-urls.json")
     entries = json.loads(source.read_text(encoding="utf-8"))["screenshots"]
+    if args.only:
+        entries = [entry for entry in entries if entry["lesson_id"] in args.only]
     changed_lessons = set()
     for entry in entries:
         url = entry["url"]

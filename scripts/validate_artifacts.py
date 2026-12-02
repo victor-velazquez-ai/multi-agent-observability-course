@@ -116,6 +116,19 @@ def main() -> None:
                 errors.append(
                     f"{entry['lesson_id']}: screenshot mide {width}x{height}, no 1920x1080"
                 )
+            if "session_id" in entry:
+                # Vista de sesión: la URL nombra la sesión y cada traza exportada la lleva.
+                if entry["session_id"] not in entry["url"]:
+                    errors.append(f"{entry['lesson_id']}: la URL no contiene la sesión")
+                for trace_id in entry["trace_ids"]:
+                    sessions = set()
+                    for export in (ROOT / "artifacts/vendor-exports/langfuse").glob("trace-*.json"):
+                        value = json.loads(export.read_text(encoding="utf-8"))
+                        if value.get("trace_id") == trace_id:
+                            sessions = {o.get("sessionId") for o in value["observations"]}
+                    if sessions != {entry["session_id"]}:
+                        errors.append(f"{entry['lesson_id']}: {trace_id} sin la sesión exportada")
+                continue
             trace_id = entry["trace_id"]
             if trace_id not in entry["url"].replace("-", ""):
                 errors.append(f"{entry['lesson_id']}: la URL no contiene el trace ID exportado")
@@ -137,11 +150,23 @@ def main() -> None:
             root = next((o for o in observations if not o.get("parentObservationId")), {})
             if not (root.get("input") and root.get("output")):
                 errors.append(f"Langfuse {version}: la raíz no tiene input/output")
+            # Una generación por especialista: un span "ChatOpenAI" extra duplicaría costo.
+            generations = [o for o in observations if o.get("type") == "GENERATION"]
+            if len(generations) != 3 or any(o.get("name") == "ChatOpenAI" for o in observations):
+                errors.append(
+                    f"Langfuse {version}: {len(generations)} generaciones, se esperaban 3"
+                )
         ls_path = vendor_exports / "langsmith" / f"trace-{version}.json"
         if ls_path.exists():
-            root = json.loads(ls_path.read_text(encoding="utf-8"))["root_retrieved"]
+            exported = json.loads(ls_path.read_text(encoding="utf-8"))
+            root = exported["root_retrieved"]
             if not (root.get("inputs") and root.get("outputs")):
                 errors.append(f"LangSmith {version}: la raíz no tiene inputs/outputs")
+            llm_runs = [run for run in exported["query"] if run.get("run_type") == "llm"]
+            if len(llm_runs) != 3 or any(
+                run.get("name") == "ChatOpenAI" for run in exported["query"]
+            ):
+                errors.append(f"LangSmith {version}: {len(llm_runs)} runs LLM, se esperaban 3")
     if vendor_exports.exists():
         for path in vendor_exports.rglob("*.json"):
             text = path.read_text(encoding="utf-8", errors="ignore")

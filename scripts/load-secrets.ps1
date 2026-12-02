@@ -14,6 +14,12 @@ $env:UV_PYTHON = $hostPython
 $env:UV_PYTHON_DOWNLOADS = "never"
 $env:UV_CACHE_DIR = Join-Path $repo ".cache\uv"
 
+$langchainTracerVariables = @(
+    "LANGSMITH_TRACING", "LANGSMITH_TRACING_V2", "LANGCHAIN_TRACING", "LANGCHAIN_TRACING_V2",
+    "LANGSMITH_OTEL_ENABLED", "LANGSMITH_OTEL_ONLY"
+)
+$langchainTracerVariables | ForEach-Object { [Environment]::SetEnvironmentVariable($_, $null, "Process") }
+
 function Import-KeyFile([string]$path, [string]$singleName = "") {
     if (-not (Test-Path -LiteralPath $path)) { throw "Falta el archivo local requerido: $path" }
     $lines = @(Get-Content -LiteralPath $path)
@@ -25,6 +31,8 @@ function Import-KeyFile([string]$path, [string]$singleName = "") {
         if (-not $line.Trim() -or $line.Trim().StartsWith("#")) { continue }
         $parts = $line.Split("=", 2)
         if ($parts.Count -ne 2) { throw "Línea inválida en archivo local de claves." }
+        # El tracer propio de LangChain duplicaría cada llamada como span "ChatOpenAI".
+        if ($parts[0].Trim() -in $langchainTracerVariables) { continue }
         [Environment]::SetEnvironmentVariable($parts[0].Trim(), $parts[1].Trim(), "Process")
     }
 }

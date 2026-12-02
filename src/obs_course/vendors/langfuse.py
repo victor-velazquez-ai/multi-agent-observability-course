@@ -11,6 +11,7 @@ from urllib.parse import quote
 from langfuse import get_client
 
 from ..config import ARTIFACTS_ROOT
+from ..live import SESSION_ID
 from ..manifests import sha256_file, write_json
 from ..prompts.registry import PROMPT_NAME, VERSIONS, prompt_path
 
@@ -190,5 +191,6 @@ def ui_urls(trace_ids: dict[str, str]) -> dict[str, str]:
     return {
         "trace_v1": f"{base}/project/{project['id']}/traces/{trace_ids['v1']}",
         "trace_v2": f"{base}/project/{project['id']}/traces/{trace_ids['v2']}",
+        "session": f"{base}/project/{project['id']}/sessions/{quote(SESSION_ID, safe='')}",
         "prompts": f"{base}/project/{project['id']}/prompts/{quote(PROMPT_NAME, safe='')}",
     }

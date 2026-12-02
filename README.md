@@ -69,6 +69,11 @@ La captura live se niega a llamar OpenAI hasta que Git demuestre que
 `incident/OBS-INC-001/manifest.json` ya pertenece a un commit. Cada request usa
 cache por hash, reserva conservadora y hard stop agregado de USD 0.50. El SDK
 no hace retries ocultos. Las repeticiones idénticas son cache hit y no gastan.
+Un cache hit dura milisegundos, así que no mide latencia: para medirla,
+`OBS_OPENAI_CACHE=refresh` ignora el cache una vez, pasa por el mismo ledger y
+reemplaza cada entrada. El loader nunca exporta `LANGSMITH_TRACING` ni
+`LANGSMITH_OTEL_ENABLED`: el tracer propio de LangChain duplicaría cada llamada
+como un span `ChatOpenAI` con tokens y costo repetidos.
 
 Langfuse y LangSmith son opcionales para aprender offline, pero sus lecciones
 del video usan exports y screenshots reales. El proceso emite un mismo árbol a

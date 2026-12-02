@@ -6,14 +6,29 @@ import json
 import os
 import subprocess
 
-from build_index import main as build_index
-from capture_all import capture_all
+# El tracer propio de LangChain/LangSmith emite un span "ChatOpenAI" extra en el
+# provider global que abre el SDK de Langfuse: duplica tokens y costo por llamada.
+# La captura exporta a ambos backends solo por los dos exporters OTLP explícitos.
+LANGCHAIN_TRACER_VARIABLES = (
+    "LANGSMITH_TRACING",
+    "LANGSMITH_TRACING_V2",
+    "LANGCHAIN_TRACING",
+    "LANGCHAIN_TRACING_V2",
+    "LANGSMITH_OTEL_ENABLED",
+    "LANGSMITH_OTEL_ONLY",
+)
+for _name in LANGCHAIN_TRACER_VARIABLES:
+    os.environ.pop(_name, None)
 
-from obs_course.config import ARTIFACTS_ROOT, INCIDENT_ROOT, PROJECT_ROOT
-from obs_course.heavy import heavy_lock
-from obs_course.live import run_all_versions
-from obs_course.manifests import write_json
-from obs_course.vendors.smoke import run_dual_otlp_smoke
+from build_index import main as build_index  # noqa: E402
+from capture_all import capture_all  # noqa: E402
+
+from obs_course.budget import cache_refresh_enabled  # noqa: E402
+from obs_course.config import ARTIFACTS_ROOT, INCIDENT_ROOT, PROJECT_ROOT  # noqa: E402
+from obs_course.heavy import heavy_lock  # noqa: E402
+from obs_course.live import SESSION_ID, run_all_versions  # noqa: E402
+from obs_course.manifests import write_json  # noqa: E402
+from obs_course.vendors.smoke import run_dual_otlp_smoke  # noqa: E402
 
 
 def _incident_commit() -> str:
@@ -62,6 +77,8 @@ def main() -> None:
             langfuse_prompt_versions=prompt_versions,
         )
         replay["incident_commit"] = incident_commit
+        replay["openai_cache_mode"] = "refresh" if cache_refresh_enabled() else "use"
+        replay["langchain_tracer"] = "disabled"
         output = ARTIFACTS_ROOT / "replay" / "live-runs.json"
         write_json(output, replay)
 
@@ -78,6 +95,12 @@ def main() -> None:
             export_langfuse(all_trace_ids)
             ensure_operator_score(trace_ids["v2"])
             lf_urls = langfuse_urls(trace_ids)
+            # obs-3-4 abre la generación de billing v2 para que se vea su prompt enlazado.
+            billing_v2 = next(
+                span["span_id"]
+                for span in replay["runs"]["v2"]["spans"]
+                if span.get("prompt_name") == "meridian-billing-specialist"
+            )
             screenshot_entries.extend(
                 [
                     {
@@ -88,10 +111,19 @@ def main() -> None:
                         "output": "artifacts/captures/obs-3-1/langfuse-trace.png",
                     },
                     {
+                        "lesson_id": "obs-3-3",
+                        "vendor": "langfuse",
+                        "session_id": SESSION_ID,
+                        "trace_ids": [trace_ids[version] for version in ("v1", "v2", "v3")],
+                        "url": lf_urls["session"],
+                        "output": "artifacts/captures/obs-3-3/langfuse-session.png",
+                    },
+                    {
                         "lesson_id": "obs-3-4",
                         "vendor": "langfuse",
                         "trace_id": trace_ids["v2"],
-                        "url": lf_urls["trace_v2"],
+                        "observation_id": billing_v2,
+                        "url": f"{lf_urls['trace_v2']}?observation={billing_v2}",
                         "output": "artifacts/captures/obs-3-4/langfuse-prompt-link.png",
                     },
                     {
