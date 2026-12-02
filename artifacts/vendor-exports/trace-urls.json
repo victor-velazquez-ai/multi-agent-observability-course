@@ -4,29 +4,42 @@
     {
       "lesson_id": "obs-3-1",
       "output": "artifacts/captures/obs-3-1/langfuse-trace.png",
-      "trace_id": "f1ab785df974eccc7d50e71f75686e45",
-      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/traces/f1ab785df974eccc7d50e71f75686e45",
+      "trace_id": "1ce2e2d5d27167184f7dc99345ccd0b9",
+      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/traces/1ce2e2d5d27167184f7dc99345ccd0b9",
+      "vendor": "langfuse"
+    },
+    {
+      "lesson_id": "obs-3-3",
+      "output": "artifacts/captures/obs-3-3/langfuse-session.png",
+      "session_id": "mx-2048-review-2026-12-02",
+      "trace_ids": [
+        "1ce2e2d5d27167184f7dc99345ccd0b9",
+        "89e0bd46a9c4b44edc057869c68b89f2",
+        "c3b33caccdba853124410ba57d0a82e3"
+      ],
+      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/sessions/mx-2048-review-2026-12-02",
       "vendor": "langfuse"
     },
     {
       "lesson_id": "obs-3-4",
+      "observation_id": "63a02a6436afdfa2",
       "output": "artifacts/captures/obs-3-4/langfuse-prompt-link.png",
-      "trace_id": "4c025399bd86ab8fc9443a1172fc94ba",
-      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/traces/4c025399bd86ab8fc9443a1172fc94ba",
+      "trace_id": "89e0bd46a9c4b44edc057869c68b89f2",
+      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/traces/89e0bd46a9c4b44edc057869c68b89f2?observation=63a02a6436afdfa2",
       "vendor": "langfuse"
     },
     {
       "lesson_id": "obs-3-5",
       "output": "artifacts/captures/obs-3-5/langfuse-score.png",
-      "trace_id": "4c025399bd86ab8fc9443a1172fc94ba",
-      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/traces/4c025399bd86ab8fc9443a1172fc94ba",
+      "trace_id": "89e0bd46a9c4b44edc057869c68b89f2",
+      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/traces/89e0bd46a9c4b44edc057869c68b89f2",
       "vendor": "langfuse"
     },
     {
       "lesson_id": "obs-4-1",
       "output": "artifacts/captures/obs-4-1/langsmith-trace.png",
-      "trace_id": "f1ab785df974eccc7d50e71f75686e45",
-      "url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/f1ab785d-f974-eccc-7d50-e71f75686e45?start_time=2026-12-02T20%3A42%3A57.296090%2B00%3A00",
+      "trace_id": "1ce2e2d5d27167184f7dc99345ccd0b9",
+      "url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/1ce2e2d5-d271-6718-4f7d-c99345ccd0b9/run/1ce2e2d5-d271-6718-4f7d-c99345ccd0b9?start_time=2026-12-02T21%3A50%3A19.262553%2B00%3A00",
       "vendor": "langsmith"
     }
   ]

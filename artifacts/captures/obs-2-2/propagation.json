@@ -1,39 +1,39 @@
 {
   "broken": {
     "one_trace": false,
-    "parent_span_id": "8b5fe962a219fc76"
+    "parent_span_id": "3aea62db59f4a884"
   },
   "linked": {
     "correct_parent": true,
     "one_trace": true
   },
   "linked_carrier": {
-    "traceparent": "00-b45216ebf24c84ed2fda8641ec7dbce2-629e168ed74f1776-03"
+    "traceparent": "00-368774c927bddc5ea1d1771c1c3217a9-0cdaaab34390610f-03"
   },
   "spans": [
     {
       "name": "child-linked",
-      "parent_span_id": "629e168ed74f1776",
-      "span_id": "13e683153a78d080",
-      "trace_id": "b45216ebf24c84ed2fda8641ec7dbce2"
+      "parent_span_id": "0cdaaab34390610f",
+      "span_id": "a3a2a4502b7f0b50",
+      "trace_id": "368774c927bddc5ea1d1771c1c3217a9"
     },
     {
       "name": "parent-linked",
       "parent_span_id": null,
-      "span_id": "629e168ed74f1776",
-      "trace_id": "b45216ebf24c84ed2fda8641ec7dbce2"
+      "span_id": "0cdaaab34390610f",
+      "trace_id": "368774c927bddc5ea1d1771c1c3217a9"
     },
     {
       "name": "parent-broken",
       "parent_span_id": null,
-      "span_id": "8b5fe962a219fc76",
-      "trace_id": "3d155c665240c3fe5f3aaecb92a5f09d"
+      "span_id": "3aea62db59f4a884",
+      "trace_id": "9851c8d0f0a85538e917352521d19f9a"
     },
     {
       "name": "child-broken",
       "parent_span_id": null,
-      "span_id": "137d34a42f3d2957",
-      "trace_id": "6d2186a2756e075688b69ae07e8cc29c"
+      "span_id": "0bd08dc46ab14d78",
+      "trace_id": "90ec2b3cfb03430a75ff0defe6fdb3e4"
     }
   ]
 }

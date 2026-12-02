@@ -8,16 +8,16 @@
     "data/meridian/shipments.json": "689e82f82ae0ff52a45dd4bb27ff3e4f196c1e677ca33d7d9f18db0ff29d99c1",
     "incident/OBS-INC-001/manifest.json": "a708c16753f5f164716b624ed7a975700aa195c51b469c144d57401e205b73db"
   },
-  "duration_seconds": 0.00242,
+  "duration_seconds": 0.003137,
   "exit_code": 0,
-  "git_commit": "5edac76abd2276dca971923a3b2ea3777497e510",
+  "git_commit": "46f9fc438c77be60a05dd46aa71cc0132d2aa1f4",
   "git_dirty": true,
   "key_values": {
     "designed_before_run": true,
     "incident_id": "OBS-INC-001",
     "manifest_sha256": "bb53ddd70fc20b5ab605b9de1065192bd3a4a48af374855ea6bf2845f3923ef6"
   },
-  "ledger_total_usd": 0.0003502,
+  "ledger_total_usd": 0.0009118,
   "lesson_id": "obs-5-1",
   "measurement_source": "offline_calculation",
   "model_id": null,
@@ -38,5 +38,5 @@
   "provider": "none",
   "response_model_ids": [],
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T20:43:50.120561+00:00"
+  "timestamp_utc": "2026-12-02T22:03:40.051431+00:00"
 }

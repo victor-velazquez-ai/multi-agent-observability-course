@@ -8,16 +8,16 @@
     "data/meridian/shipments.json": "689e82f82ae0ff52a45dd4bb27ff3e4f196c1e677ca33d7d9f18db0ff29d99c1",
     "incident/OBS-INC-001/manifest.json": "a708c16753f5f164716b624ed7a975700aa195c51b469c144d57401e205b73db"
   },
-  "duration_seconds": 0.002804,
+  "duration_seconds": 0.004411,
   "exit_code": 0,
-  "git_commit": "5edac76abd2276dca971923a3b2ea3777497e510",
+  "git_commit": "46f9fc438c77be60a05dd46aa71cc0132d2aa1f4",
   "git_dirty": true,
   "key_values": {
     "candidate_count": 1,
     "gold": false,
     "review_status": "needs_review"
   },
-  "ledger_total_usd": 0.0003502,
+  "ledger_total_usd": 0.0009118,
   "lesson_id": "obs-6-2",
   "measurement_source": "offline_calculation",
   "model_id": "gpt-6-luna",
@@ -40,5 +40,5 @@
     "gpt-6-luna"
   ],
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T20:43:56.753929+00:00"
+  "timestamp_utc": "2026-12-02T22:03:47.903065+00:00"
 }

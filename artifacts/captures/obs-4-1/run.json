@@ -8,9 +8,9 @@
     "data/meridian/shipments.json": "689e82f82ae0ff52a45dd4bb27ff3e4f196c1e677ca33d7d9f18db0ff29d99c1",
     "incident/OBS-INC-001/manifest.json": "a708c16753f5f164716b624ed7a975700aa195c51b469c144d57401e205b73db"
   },
-  "duration_seconds": 0.003954,
+  "duration_seconds": 0.00834,
   "exit_code": 0,
-  "git_commit": "5edac76abd2276dca971923a3b2ea3777497e510",
+  "git_commit": "46f9fc438c77be60a05dd46aa71cc0132d2aa1f4",
   "git_dirty": true,
   "key_values": {
     "agent_id": "meridian-exceptions",
@@ -18,7 +18,7 @@
     "langsmith_status": "captured",
     "project_variable_present": false
   },
-  "ledger_total_usd": 0.0003502,
+  "ledger_total_usd": 0.0009118,
   "lesson_id": "obs-4-1",
   "measurement_source": "live_openai_responses_api",
   "model_id": "gpt-6-luna",
@@ -43,5 +43,5 @@
     "gpt-6-luna"
   ],
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T20:43:46.451378+00:00"
+  "timestamp_utc": "2026-12-02T22:03:34.557333+00:00"
 }

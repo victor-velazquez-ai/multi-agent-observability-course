@@ -1,3 +1,3 @@
 [obs-3-2] evidencia calculada
 generation leaves=3
-trace cost=0.0001773000 USD
+trace cost=0.0001723000 USD

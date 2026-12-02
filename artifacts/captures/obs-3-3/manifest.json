@@ -8,12 +8,17 @@
     {
       "bytes": 816,
       "path": "filters.json",
-      "sha256": "1b733884f388a35368624872fe31e4bf03e88a3a25134fca0117de24a353cd05"
+      "sha256": "729e48a5e5c8ad4233e13933487d9a0c6729bf421a36428dd8b30e0108c7e4c7"
+    },
+    {
+      "bytes": 123109,
+      "path": "langfuse-session.png",
+      "sha256": "5ad20f62773c1aaed26ea47c801da87553ea3e268679fb73added9352b0762ce"
     },
     {
       "bytes": 1746,
       "path": "run.json",
-      "sha256": "d4ddb1ea9704802920e0f8c63c402aafce9562bc197f486a09da7029c427a3ef"
+      "sha256": "66b2eca9f64c6086568ca540af8d19d5f797136a9c947130676910b461bd3cb1"
     },
     {
       "bytes": 0,
@@ -26,6 +31,6 @@
       "sha256": "3b8c7828ad213128494bc392b8ca3a8ccd999a263fcff40f27e1772a43e8f4fc"
     }
   ],
-  "package_sha256": "603652bcb7a97f9db03b374bd9c3aab29f34e44c83415d041f35af3e3c585af7",
+  "package_sha256": "5026a63da5d9f396aeb378333a0bac1346319743cf204e1ba13d54c29653e535",
   "schema_version": 1
 }

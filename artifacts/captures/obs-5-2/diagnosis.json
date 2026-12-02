@@ -3,7 +3,7 @@
   "baseline_prompt_version": "v1",
   "first_divergence_agent": "meridian-billing",
   "first_divergence_prompt_version": "v2",
-  "first_divergence_span_id": "7c7550fcd9072091",
+  "first_divergence_span_id": "63a02a6436afdfa2",
   "fixed_input_tokens": 176,
   "fixed_prompt_version": "v3",
   "incident_id": "OBS-INC-001",

@@ -6,14 +6,14 @@
       "sha256": "5c46e2e3d3d6ff996f37542e1dff56bf534f13db1440e09f94e2895a630be643"
     },
     {
-      "bytes": 174620,
+      "bytes": 187848,
       "path": "langfuse-prompt-link.png",
-      "sha256": "8c0dc809f5f82aa6cf73aa8326b769e1c7293aa7fcbb733d5e060bf77e6b3efc"
+      "sha256": "8e6ce34e6e09b01ecdb4a73d4252a06ccbbd882b1fcc6c5a27cb0a217841caa5"
     },
     {
-      "bytes": 51965,
+      "bytes": 52473,
       "path": "linked-trace-v2.json",
-      "sha256": "8507daf93726ae487da9f3b41647ac4cfe5fc94dc716a46f85616a4ed10a34dc"
+      "sha256": "42a9849826367fcc79ead381fc5a1a62bd4a138d97a45e28a64e03a0d8254eaf"
     },
     {
       "bytes": 4700,
@@ -21,9 +21,9 @@
       "sha256": "2beccba711c3de552e7ddd3409679eca950b929543f441a997fb8ae94518a084"
     },
     {
-      "bytes": 1731,
+      "bytes": 1730,
       "path": "run.json",
-      "sha256": "2d9359a8872762be4de5edd739a0eb1f5b18eae8e6b0b09380c6ab303998a14b"
+      "sha256": "38455f736d8983c0840d25aded232e0c561e969cdb9263b20ce38ea320478f6d"
     },
     {
       "bytes": 0,
@@ -36,6 +36,6 @@
       "sha256": "366a873a5958d706fb6be29e80e05d4d02357a21935cc1117a73498e5c593bf3"
     }
   ],
-  "package_sha256": "f6cefbb9ff2cc783b131b1f6966254d1f49b55860e1979d48c5f99480d9579cc",
+  "package_sha256": "e4757d0e26b64719134ad38f89e347deddd28e5e1c06429dc8ccbc8d4975c289",
   "schema_version": 1
 }

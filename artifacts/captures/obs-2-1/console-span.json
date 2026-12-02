@@ -16,6 +16,6 @@
   "name": "chat gpt-6-luna",
   "narratable_metrics": false,
   "otel_tracing_stability": "Stable",
-  "span_id": "1a974bffdcfdf19a",
-  "trace_id": "8ba1271ab0a4d6ecc2998a068cc6845a"
+  "span_id": "7fd82513c3c2df2b",
+  "trace_id": "b28cb900d22f9689dbcfea6aabee72ba"
 }
