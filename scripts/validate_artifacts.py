@@ -130,6 +130,18 @@ def main() -> None:
             if not paired:
                 errors.append(f"{entry['lesson_id']}: screenshot sin JSON del mismo trace ID")
     vendor_exports = ROOT / "artifacts" / "vendor-exports"
+    for version in ("v1", "v2", "v3"):
+        lf_path = vendor_exports / "langfuse" / f"trace-{version}.json"
+        if lf_path.exists():
+            observations = json.loads(lf_path.read_text(encoding="utf-8"))["observations"]
+            root = next((o for o in observations if not o.get("parentObservationId")), {})
+            if not (root.get("input") and root.get("output")):
+                errors.append(f"Langfuse {version}: la raíz no tiene input/output")
+        ls_path = vendor_exports / "langsmith" / f"trace-{version}.json"
+        if ls_path.exists():
+            root = json.loads(ls_path.read_text(encoding="utf-8"))["root_retrieved"]
+            if not (root.get("inputs") and root.get("outputs")):
+                errors.append(f"LangSmith {version}: la raíz no tiene inputs/outputs")
     if vendor_exports.exists():
         for path in vendor_exports.rglob("*.json"):
             text = path.read_text(encoding="utf-8", errors="ignore")

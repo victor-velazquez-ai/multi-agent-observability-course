@@ -11,7 +11,12 @@ from langchain_core.messages import HumanMessage, SystemMessage
 from opentelemetry.trace import SpanKind
 
 from .budget import CachedChatResult, budgeted_openai_chat
-from .meridian.tools import billing_context, communication_context, tracking_context
+from .meridian.tools import (
+    billing_context,
+    case_record,
+    communication_context,
+    tracking_context,
+)
 from .prompts.registry import billing_messages
 from .telemetry import genai_attributes as ga
 from .telemetry.exporters import ExportBundle, create_export_bundle
@@ -49,6 +54,24 @@ def _text(content: Any) -> str:
         if parts:
             return "\n".join(parts)
     return json.dumps(content, ensure_ascii=False)
+
+
+def _json_or_text(text: str) -> Any:
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return text
+
+
+def _io(*, input: Any = None, output: Any = None) -> dict[str, str]:
+    """El mismo input/output con el nombre que lee cada backend."""
+    values = {}
+    for direction, value in (("input", input), ("output", output)):
+        if value is not None:
+            text = value if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
+            values[f"langfuse.observation.{direction}"] = text  # Langfuse v4
+            values[f"{direction}.value"] = text  # LangSmith
+    return values
 
 
 def _set(span: Any, values: dict[str, Any]) -> None:
@@ -144,7 +167,6 @@ def _invoke_specialist(
                         "course.request_hash": result.request_hash,
                         "gen_ai.usage.cost": result.cost_usd,
                         "langfuse.observation.type": "generation",
-                        "langfuse.observation.input": captured_input,
                         "langfuse.observation.model.name": result.model_id,
                         "langsmith.metadata.prompt_name": f"meridian-{name}-specialist",
                         "langsmith.metadata.prompt_version": version if name == "billing" else "v1",
@@ -153,7 +175,7 @@ def _invoke_specialist(
                 )
                 output = _text(scrub(result.content))
                 gen_span.set_attribute("course.output", output)
-                gen_span.set_attribute("langfuse.observation.output", output)
+                _set(gen_span, _io(input=captured_input, output=output))
                 if name == "billing" and langfuse_prompt_versions:
                     _set(
                         gen_span,
@@ -228,6 +250,8 @@ def run_version(
     tracer = bundle.provider.get_tracer("obs-course-live", "0.1.0")
     outputs: dict[str, str] = {}
     trace_attributes = _trace_attributes(version)
+    case = scrub(case_record("MX-2048"))
+    request = {key: case[key] for key in ("case_id", "customer_name", "summary", "business_impact")}
     with tracer.start_as_current_span("meridian.exception.resolve") as root:
         trace_id = root.get_span_context().trace_id
         trace_attributes["langsmith.trace.id"] = str(uuid.UUID(int=trace_id))
@@ -235,6 +259,7 @@ def run_version(
             root,
             {
                 **trace_attributes,
+                **_io(input=request),
                 "case.id": "MX-2048",
                 "langfuse.observation.type": "chain",
                 "langsmith.is_root": True,
@@ -260,6 +285,13 @@ def run_version(
                     langfuse_prompt_versions=langfuse_prompt_versions,
                 )
                 outputs[name] = _text(scrub(result.content))
+        resolution = {
+            "case_id": "MX-2048",
+            "tracking": _json_or_text(outputs["tracking"]),
+            "billing": _json_or_text(outputs["billing"]),
+            "customer_update": outputs["communication"],
+        }
+        _set(root, _io(output=resolution))
     bundle.provider.force_flush(timeout_millis=30_000)
     return _normalise(bundle, trace_id, version=version), outputs
 

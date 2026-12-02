@@ -24,6 +24,8 @@ SELECTS = [
     "LATENCY_SECONDS",
     "ERROR",
     "EXTRA",
+    "INPUTS",
+    "OUTPUTS",
     "METADATA",
     "PARENT_RUN_IDS",
     "PROJECT_ID",
