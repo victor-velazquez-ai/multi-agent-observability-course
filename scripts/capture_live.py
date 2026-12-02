@@ -94,7 +94,7 @@ def main() -> None:
 
             export_langfuse(all_trace_ids)
             ensure_operator_score(trace_ids["v2"])
-            lf_urls = langfuse_urls(trace_ids)
+            lf_urls = langfuse_urls(trace_ids, SESSION_ID)
             # obs-3-4 abre la generación de billing v2 para que se vea su prompt enlazado.
             billing_v2 = next(
                 span["span_id"]

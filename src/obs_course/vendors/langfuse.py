@@ -11,7 +11,6 @@ from urllib.parse import quote
 from langfuse import get_client
 
 from ..config import ARTIFACTS_ROOT
-from ..live import SESSION_ID
 from ..manifests import sha256_file, write_json
 from ..prompts.registry import PROMPT_NAME, VERSIONS, prompt_path
 
@@ -184,13 +183,13 @@ def ensure_operator_score(trace_id: str, *, timeout_seconds: int = 30) -> dict[s
     raise RuntimeError("Langfuse no devolvió a tiempo el score de operador.")
 
 
-def ui_urls(trace_ids: dict[str, str]) -> dict[str, str]:
+def ui_urls(trace_ids: dict[str, str], session_id: str) -> dict[str, str]:
     client = get_client()
     project = _project(client)
     base = os.getenv("LANGFUSE_BASE_URL", "https://us.cloud.langfuse.com").rstrip("/")
     return {
         "trace_v1": f"{base}/project/{project['id']}/traces/{trace_ids['v1']}",
         "trace_v2": f"{base}/project/{project['id']}/traces/{trace_ids['v2']}",
-        "session": f"{base}/project/{project['id']}/sessions/{quote(SESSION_ID, safe='')}",
+        "session": f"{base}/project/{project['id']}/sessions/{quote(session_id, safe='')}",
         "prompts": f"{base}/project/{project['id']}/prompts/{quote(PROMPT_NAME, safe='')}",
     }

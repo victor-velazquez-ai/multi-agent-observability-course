@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import math
-import os
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
@@ -12,7 +11,7 @@ from typing import Any
 from langchain_core.messages import AIMessage, BaseMessage
 from langchain_openai import ChatOpenAI
 
-from .config import ARTIFACTS_ROOT, LESSON_CAP_USD, OPENAI_CHAT_MODEL
+from .config import ARTIFACTS_ROOT, LESSON_CAP_USD, OPENAI_CHAT_MODEL, cache_refresh_enabled
 from .ledger import OpenAILedger, file_lock
 from .manifests import canonical_json_bytes, sha256_bytes, write_json
 from .telemetry.costs import generation_cost
@@ -71,18 +70,6 @@ def _usage(message: AIMessage) -> tuple[int, int, int, int]:
     if uncached < 0:
         raise RuntimeError("Los buckets de input reportados no son exclusivos.")
     return uncached, cached_read, cache_write, output_tokens
-
-
-def cache_refresh_enabled() -> bool:
-    """`OBS_OPENAI_CACHE=refresh` ignora el cache leído para medir latencia real.
-
-    La llamada pasa igual por reserva y ledger, y el resultado reemplaza la entrada
-    del cache, así que una corrida posterior vuelve a ser gratuita.
-    """
-    mode = os.getenv("OBS_OPENAI_CACHE", "use").strip().lower()
-    if mode not in {"use", "refresh"}:
-        raise ValueError("OBS_OPENAI_CACHE debe ser 'use' o 'refresh'.")
-    return mode == "refresh"
 
 
 def budgeted_openai_chat(

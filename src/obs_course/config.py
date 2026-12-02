@@ -35,6 +35,18 @@ def available_memory_mb() -> float:
         return -1.0
 
 
+def cache_refresh_enabled() -> bool:
+    """`OBS_OPENAI_CACHE=refresh` ignora el cache leído para medir latencia real.
+
+    La llamada pasa igual por reserva y ledger, y el resultado reemplaza la entrada
+    del cache, así que una corrida posterior vuelve a ser gratuita.
+    """
+    mode = os.getenv("OBS_OPENAI_CACHE", "use").strip().lower()
+    if mode not in {"use", "refresh"}:
+        raise ValueError("OBS_OPENAI_CACHE debe ser 'use' o 'refresh'.")
+    return mode == "refresh"
+
+
 def package_versions() -> dict[str, str]:
     names = (
         "multi-agent-observability-course",
