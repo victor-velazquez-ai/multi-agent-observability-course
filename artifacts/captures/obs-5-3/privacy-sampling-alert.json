@@ -1,0 +1,32 @@
+{
+  "alert_demo": {
+    "breaches": 1,
+    "is_slo": false,
+    "metric": "billing_input_tokens",
+    "observations": [
+      418,
+      1036,
+      441,
+      455,
+      460
+    ],
+    "threshold": 800
+  },
+  "raw_present_in_export": false,
+  "redacted": {
+    "authorization": "Bearer [REDACTED_KEY]",
+    "contact": "[REDACTED_EMAIL]",
+    "path": "[REDACTED_USER_PATH]\\capture.json",
+    "phone": "[REDACTED_PHONE]"
+  },
+  "sampling": {
+    "cannot_retain_future_errors_selectively": true,
+    "configured_rate": 0.25,
+    "kept_trace_ids": [
+      "trace-00",
+      "trace-04",
+      "trace-08"
+    ],
+    "kind": "head"
+  }
+}

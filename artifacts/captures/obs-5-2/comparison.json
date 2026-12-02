@@ -1,0 +1,24 @@
+{
+  "fixed_input_delta_v3_v1": 23,
+  "input_token_delta_v2_v1": 618,
+  "input_token_ratio_v2_v1": 2.4785,
+  "narratable_metrics": false,
+  "source": "deterministic_offline_fixture",
+  "versions": {
+    "v1": {
+      "cost_usd": 8.28e-05,
+      "input_tokens": 418,
+      "output_tokens": 82
+    },
+    "v2": {
+      "cost_usd": 0.0001451,
+      "input_tokens": 1036,
+      "output_tokens": 83
+    },
+    "v3": {
+      "cost_usd": 8.41e-05,
+      "input_tokens": 441,
+      "output_tokens": 80
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "bytes": 92,
+      "path": "command.txt",
+      "sha256": "4ba2aa9aee92c08193f855015ab30fbe366229418bc3fed0beae0c0404ed2ee4"
+    },
+    {
+      "bytes": 177,
+      "path": "langfuse-score-export.json",
+      "sha256": "790279615ad109d795d991075fd69320da34a6703fc5181a9e0265299b6086ec"
+    },
+    {
+      "bytes": 1650,
+      "path": "run.json",
+      "sha256": "8aa71d4e372fedc17f3395f229ae0d863450f67e8860ea705cba59e723af68e8"
+    },
+    {
+      "bytes": 246,
+      "path": "score.json",
+      "sha256": "4c66bae655495c5ee86626c559ed408e7c486ed3593c6209efe4ababd37d8e51"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 114,
+      "path": "stdout.txt",
+      "sha256": "6e07c504715cc6264e22c4b746354705cfdfa32ec952e0d68756544e0fcf75cb"
+    }
+  ],
+  "package_sha256": "b466962ae21f3b7e176bbf312645b22a8a235ddfd2e41e7e8dc0d0db03974296",
+  "schema_version": 1
+}

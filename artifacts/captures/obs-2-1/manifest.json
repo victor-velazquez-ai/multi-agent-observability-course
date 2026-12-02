@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "bytes": 92,
+      "path": "command.txt",
+      "sha256": "b412ef5dd0285fb7211ecbfb48e1ee2df4f48711673856e42eb6b7f41936bf02"
+    },
+    {
+      "bytes": 748,
+      "path": "console-span.json",
+      "sha256": "658772b588fe70f672a4cc199b0ef25fc12aadffcc53745e9aab03f03924f16e"
+    },
+    {
+      "bytes": 1620,
+      "path": "run.json",
+      "sha256": "eef4e65da80b3aacdbd68db04f201052265c0a46e0ee24ce80286d51e05ae4b3"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 366,
+      "path": "stdout.txt",
+      "sha256": "c7fc19d39e187215fd66abc56023c30305633fab39cdd1f88f14ade5fc4d272f"
+    }
+  ],
+  "package_sha256": "fd57f83305fc77c3ed47a30d37133d181d56e2f7b76c4e4b2a50f7d9c72df173",
+  "schema_version": 1
+}

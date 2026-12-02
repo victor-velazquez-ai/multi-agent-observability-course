@@ -1,0 +1,27 @@
+[
+  {
+    "invoice_id": "INV-7781",
+    "case_id": "MX-2048",
+    "shipment_id": "SHP-772904",
+    "invoice_date": "2026-11-18",
+    "subtotal_usd": 7400.0,
+    "freight_charge_usd": 2260.0,
+    "refund_requested_usd": 1850.0,
+    "status": "paid",
+    "approval_status": "pending finance review",
+    "contract_reference": "ML-PREM-2026-04 section 7.2"
+  },
+  {
+    "invoice_id": "INV-7784",
+    "case_id": "MX-2051",
+    "shipment_id": "SHP-773118",
+    "invoice_date": "2026-11-19",
+    "subtotal_usd": 930.0,
+    "freight_charge_usd": 486.0,
+    "refund_requested_usd": 310.0,
+    "status": "paid",
+    "approval_status": "waiting for damage documents",
+    "contract_reference": "ML-STANDARD-2026-11 section 10.4"
+  }
+]
+

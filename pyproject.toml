@@ -1,0 +1,50 @@
+[project]
+name = "multi-agent-observability-course"
+version = "0.1.0"
+description = "Curso 06: observabilidad para sistemas multi-agente"
+readme = "README.md"
+requires-python = "==3.12.12"
+license = { text = "MIT" }
+authors = [{ name = "Victor Miguel Velazquez Espitia" }]
+dependencies = [
+  "langgraph==1.2.25",
+  "langchain==1.5.2",
+  "langchain-core==1.8.5",
+  "langchain-openai==1.8.5",
+  "langfuse==5.3.0",
+  "langsmith[otel]==0.16.5",
+  "opentelemetry-api==1.45.3",
+  "opentelemetry-sdk==1.45.3",
+  "opentelemetry-exporter-otlp-proto-http==1.45.3",
+  "pydantic==2.14.4",
+  "psutil==7.2.2",
+]
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/obs_course"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --basetemp=.cache/pytest"
+testpaths = ["tests", "exercises"]
+markers = [
+  "live: requiere OpenAI o un vendor",
+  "heavy: requiere el lock compartido y memoria disponible",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+

@@ -1,0 +1,23 @@
+{
+  "collector_used": false,
+  "destinations": {
+    "langfuse": {
+      "enabled": true,
+      "endpoint": "https://us.cloud.langfuse.com/api/public/otel/v1/traces"
+    },
+    "langsmith": {
+      "agent_id": "meridian-exceptions",
+      "enabled": true,
+      "endpoint": "https://api.smith.langchain.com/otel/v1/traces",
+      "environment": "local"
+    }
+  },
+  "force_flush": true,
+  "langfuse_api_export": true,
+  "langsmith_api_export": true,
+  "model_called": false,
+  "schema_version": 1,
+  "status": "captured",
+  "trace_id": "b2af8fc88705525e052cd4bd688f76aa",
+  "trace_uuid": "b2af8fc8-8705-525e-052c-d4bd688f76aa"
+}

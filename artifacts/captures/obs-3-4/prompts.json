@@ -1,0 +1,31 @@
+{
+  "local": [
+    {
+      "linked_generation": "v1",
+      "name": "meridian-billing-specialist",
+      "rendered_characters": 695,
+      "source_sha256": "19d9ddca94be8f8ca50eade7416c83011fa6a4c298ffcbde0068214c0e926147",
+      "version": "v1"
+    },
+    {
+      "linked_generation": "v2",
+      "name": "meridian-billing-specialist",
+      "rendered_characters": 1733,
+      "source_sha256": "8d9ae7413c0925bb4179ca8ccd9f1cdf226f138c8a7bbca5c3774ac8b5944e16",
+      "version": "v2"
+    },
+    {
+      "linked_generation": "v3",
+      "name": "meridian-billing-specialist",
+      "rendered_characters": 726,
+      "source_sha256": "c09bca9ab85d7cc085b2402263e1d96490620ef77c740198e3bcd8c75c479853",
+      "version": "v3"
+    }
+  ],
+  "vendor": {
+    "fabricated_ui": false,
+    "message": "No vendor export exists; the offline replay is shown and labeled.",
+    "status": "pending_vendor_credentials",
+    "vendor": "langfuse"
+  }
+}

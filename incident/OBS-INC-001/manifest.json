@@ -1,0 +1,31 @@
+{
+  "affected_agent": "meridian-billing",
+  "case_id": "MX-2048",
+  "designed_at_utc": "2026-12-02T19:34:12.506451Z",
+  "designed_before_run": true,
+  "description": "Billing prompt v2 includes the complete MX-2048 timeline twice: once in instructions and once in user context.",
+  "expected_scope": "Input usage, estimated cost, and latency may increase while routing and the final business decision remain unchanged.",
+  "expected_signals": [
+    "The same three specialists are selected in all conditions.",
+    "Billing input tokens increase in v2 without a promised exact ratio.",
+    "Billing input tokens in v3 return toward the v1 range.",
+    "Any mixed result is preserved and reported."
+  ],
+  "frozen_rules": {
+    "case_id": "MX-2048",
+    "graph_topology": "supervisor -> tracking -> billing -> communication",
+    "max_output_tokens": 220,
+    "model": "gpt-6-luna",
+    "reasoning_effort": "none",
+    "temperature": null
+  },
+  "incident_id": "OBS-INC-001",
+  "manifest_hash_method": "SHA-256 over canonical JSON excluding manifest_sha256",
+  "manifest_sha256": "bb53ddd70fc20b5ab605b9de1065192bd3a4a48af374855ea6bf2845f3923ef6",
+  "prompt_sha256": {
+    "v1": "19d9ddca94be8f8ca50eade7416c83011fa6a4c298ffcbde0068214c0e926147",
+    "v2": "8d9ae7413c0925bb4179ca8ccd9f1cdf226f138c8a7bbca5c3774ac8b5944e16",
+    "v3": "c09bca9ab85d7cc085b2402263e1d96490620ef77c740198e3bcd8c75c479853"
+  }
+}
+

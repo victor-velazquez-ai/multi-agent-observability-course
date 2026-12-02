@@ -1,0 +1,10 @@
+{
+  "account_used": false,
+  "diagram_label": "NO EJECUTADO",
+  "executed": false,
+  "sources": [
+    "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/GenAI-observability.html",
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html",
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/monitoring-runtime-metrics.html"
+  ]
+}

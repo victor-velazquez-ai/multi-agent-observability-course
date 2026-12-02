@@ -1,0 +1,40 @@
+{
+  "command": "uv run --frozen python -m obs_course.demos.obs_5_1 --capture-dir artifacts/captures/obs-5-1",
+  "data_hashes": {
+    "data/meridian/cases.json": "592da4bb081fe08e8bbbd8d2afd493609c09aa4998fa438d8bbe65a573a513e5",
+    "data/meridian/communications.json": "b5bb2f0917eb3b76f4dbeabae1343a0f165806e8d03c2ac1eae3e99f2e6893bf",
+    "data/meridian/invoices.json": "848592ee274867f6f0602fe7c210efd6779306af85929b618b3116f3c7d2724b",
+    "data/meridian/policies.json": "2d87dfc7c27ad264a98b32920bd98837923a0a44667a2575cce44eeecb99037a",
+    "data/meridian/shipments.json": "689e82f82ae0ff52a45dd4bb27ff3e4f196c1e677ca33d7d9f18db0ff29d99c1",
+    "incident/OBS-INC-001/manifest.json": "a708c16753f5f164716b624ed7a975700aa195c51b469c144d57401e205b73db"
+  },
+  "duration_seconds": 0.000765,
+  "exit_code": 0,
+  "git_commit": "uncommitted",
+  "git_dirty": true,
+  "key_values": {
+    "designed_before_run": true,
+    "incident_id": "OBS-INC-001",
+    "manifest_sha256": "bb53ddd70fc20b5ab605b9de1065192bd3a4a48af374855ea6bf2845f3923ef6"
+  },
+  "ledger_total_usd": 0,
+  "lesson_id": "obs-5-1",
+  "measurement_source": "offline_calculation",
+  "model_id": null,
+  "package_versions": {
+    "langchain": "1.5.2",
+    "langchain-core": "1.8.5",
+    "langchain-openai": "1.8.5",
+    "langfuse": "5.3.0",
+    "langgraph": "1.2.25",
+    "langsmith": "0.16.5",
+    "multi-agent-observability-course": "0.1.0",
+    "opentelemetry-api": "1.45.3",
+    "opentelemetry-exporter-otlp-proto-http": "1.45.3",
+    "opentelemetry-sdk": "1.45.3",
+    "pydantic": "2.14.4"
+  },
+  "provider": "none",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T19:46:34.675816+00:00"
+}

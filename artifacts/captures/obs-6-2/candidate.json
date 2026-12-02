@@ -1,0 +1,21 @@
+{
+  "candidate_id": "OBS-INC-001-MX-2048",
+  "feedback": {
+    "name": "operator_helpful",
+    "value": 0
+  },
+  "gold": false,
+  "input": {
+    "case_id": "MX-2048",
+    "task": "Review the requested service credit."
+  },
+  "observed_output": "Service credit remains pending finance review.",
+  "provenance": {
+    "generation_span_id": "0000000000000022",
+    "prompt_name": "meridian-billing-specialist",
+    "prompt_version": "v2",
+    "source": "deterministic_offline_fixture",
+    "trace_id": "4f42532d494e432d3030312d4d582048"
+  },
+  "review_status": "needs_review"
+}

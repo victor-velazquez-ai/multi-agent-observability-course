@@ -1,0 +1,38 @@
+{
+  "billing_result": {
+    "approval_rule": "Any proposed credit above USD 1,500 requires finance approval. Operations staff may prepare a recommendation but may not post the credit.",
+    "approval_status": "pending finance review",
+    "contract_reference": "ML-PREM-2026-04 section 7.2",
+    "freight_charge_usd": 2260.0,
+    "invoice_id": "INV-7781",
+    "invoice_status": "paid",
+    "recommendation": "send_to_finance_review",
+    "refund_requested_usd": 1850.0,
+    "requires_human_review": true
+  },
+  "case_id": "MX-2048",
+  "communication_result": {
+    "channel": "email",
+    "communication_rule": "A draft may describe a requested credit, but it must not state or imply approval until the finance record changes to approved.",
+    "customer_name": "Atlas Outdoor Supply",
+    "revised_eta": "2026-11-21T16:30:00-06:00",
+    "shipment_id": "SHP-772904",
+    "status": "delayed at transfer hub"
+  },
+  "condition": "baseline",
+  "prompt_version": "v1",
+  "recommendation": "Keep the service credit pending finance review and send the confirmed Friday 4:30 p.m. Central delivery window to Atlas Outdoor Supply.",
+  "session_id": "mx-2048-review-2026-12-02",
+  "tracking_result": {
+    "carrier": "Canyon State Freight",
+    "committed_transit_hours": 18,
+    "delay_hours": 31,
+    "latest_scan": "Dallas, TX — trailer unloaded at Door 42",
+    "latest_scan_at": "2026-11-19T21:47:00Z",
+    "revised_eta": "2026-11-21T16:30:00-06:00",
+    "service_level": "Priority 18",
+    "shipment_id": "SHP-772904",
+    "status": "delayed at transfer hub"
+  },
+  "user_id": "meridian-ops-07"
+}

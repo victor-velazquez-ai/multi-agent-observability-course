@@ -1,0 +1,23 @@
+[service]
+name = "meridian-exceptions-desk"
+version = "0.1.0"
+environment = "course-capture"
+
+[capture]
+record_content = true
+sample_rate = 1.0
+session_id = "mx-2048-review-2026-12-02"
+user_id = "meridian-ops-07"
+tags = ["course-06", "meridian", "mx-2048"]
+
+[langfuse]
+base_url = "https://us.cloud.langfuse.com"
+otel_path = "/api/public/otel/v1/traces"
+ingestion_version = "4"
+
+[langsmith]
+endpoint = "https://api.smith.langchain.com"
+otel_path = "/otel/v1/traces"
+agent_id = "meridian-exceptions"
+environment = "local"
+

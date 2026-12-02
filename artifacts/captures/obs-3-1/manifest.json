@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "bytes": 92,
+      "path": "command.txt",
+      "sha256": "98e35ac61064d9b3cb14df76f9786e5c7991e51bab1624ca1917c8e611dfebd0"
+    },
+    {
+      "bytes": 177,
+      "path": "langfuse-export.json",
+      "sha256": "790279615ad109d795d991075fd69320da34a6703fc5181a9e0265299b6086ec"
+    },
+    {
+      "bytes": 4670,
+      "path": "replay.json",
+      "sha256": "cdd091b1bf36f6a4db5ccc9fd0abaa4701fd582be05d65b0e3dd739f98408951"
+    },
+    {
+      "bytes": 1646,
+      "path": "run.json",
+      "sha256": "96725c19dcfbcb98ed92f1dc3816ec1863c5c3b658ba1c0f4068c74219e4640f"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 108,
+      "path": "stdout.txt",
+      "sha256": "ac765e7744374a14be4fc8b726445d38ba9a05bf4f473feb6e9fe300a90e66d2"
+    }
+  ],
+  "package_sha256": "1ee71f69d975a4ae839ff2b6343053e1462e0f28fb42b634ef18896ea831e697",
+  "schema_version": 1
+}

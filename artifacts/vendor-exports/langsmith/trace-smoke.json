@@ -1,0 +1,215 @@
+{
+  "langsmith_trace_id": "b2af8fc8-8705-525e-052c-d4bd688f76aa",
+  "otel_trace_id": "b2af8fc88705525e052cd4bd688f76aa",
+  "query": [
+    {
+      "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/b2af8fc8-8705-525e-052c-d4bd688f76aa/run/b2af8fc8-8705-525e-052c-d4bd688f76aa?start_time=2026-12-02T20:03:28.073730Z",
+      "dotted_order": "20261202T200328073731Zb2af8fc8-8705-525e-052c-d4bd688f76aa",
+      "end_time": "2026-12-02T20:03:28.073730Z",
+      "extra": {
+        "metadata": {
+          "OTEL_SPAN_ID": "bc4450e0edc06ab9",
+          "OTEL_TRACE_ID": "b2af8fc88705525e052cd4bd688f76aa",
+          "ls_run_depth": 0,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "22880ceb-338d-4819-9071-a2f9fa68e7de",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.case.id": "MX-2048",
+          "otel.span.course.capture": "dual-otlp-smoke",
+          "otel.span.langfuse.observation.type": "chain",
+          "otel.span.langfuse.session.id": "mx-2048-otel-smoke-2026-12-02",
+          "otel.span.langfuse.trace.name": "meridian.otel.smoke",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "otel-smoke"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        }
+      },
+      "id": "b2af8fc8-8705-525e-052c-d4bd688f76aa",
+      "is_root": true,
+      "latency_seconds": 0.0,
+      "metadata": {
+        "OTEL_SPAN_ID": "bc4450e0edc06ab9",
+        "OTEL_TRACE_ID": "b2af8fc88705525e052cd4bd688f76aa",
+        "ls_run_depth": 0,
+        "otel.resource.deployment.environment.name": "course-capture",
+        "otel.resource.service.instance.id": "22880ceb-338d-4819-9071-a2f9fa68e7de",
+        "otel.resource.service.name": "meridian-exceptions-desk",
+        "otel.resource.service.version": "0.1.0",
+        "otel.resource.telemetry.sdk.language": "python",
+        "otel.resource.telemetry.sdk.name": "opentelemetry",
+        "otel.resource.telemetry.sdk.version": "1.45.3",
+        "otel.span.case.id": "MX-2048",
+        "otel.span.course.capture": "dual-otlp-smoke",
+        "otel.span.langfuse.observation.type": "chain",
+        "otel.span.langfuse.session.id": "mx-2048-otel-smoke-2026-12-02",
+        "otel.span.langfuse.trace.name": "meridian.otel.smoke",
+        "otel.span.langfuse.trace.tags": [
+          "course-06",
+          "otel-smoke"
+        ],
+        "otel.span.langfuse.user.id": "meridian-ops-07"
+      },
+      "name": "meridian.otel.smoke",
+      "parent_run_ids": [],
+      "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+      "run_type": "chain",
+      "start_time": "2026-12-02T20:03:28.073730Z",
+      "status": "success",
+      "tags": [
+        "course-06",
+        "otel-smoke"
+      ],
+      "trace_id": "b2af8fc8-8705-525e-052c-d4bd688f76aa"
+    },
+    {
+      "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/b2af8fc8-8705-525e-052c-d4bd688f76aa/run/00000000-0000-0000-6b6b-8a602237e3fa?start_time=2026-12-02T20:03:28.073730Z",
+      "dotted_order": "20261202T200328073731Zb2af8fc8-8705-525e-052c-d4bd688f76aa.20261202T200328073731Z00000000-0000-0000-6b6b-8a602237e3fa",
+      "end_time": "2026-12-02T20:03:28.073730Z",
+      "extra": {
+        "invocation_params": {
+          "tool_name": "verify-export-contract"
+        },
+        "metadata": {
+          "OTEL_SPAN_ID": "6b6b8a602237e3fa",
+          "OTEL_TRACE_ID": "b2af8fc88705525e052cd4bd688f76aa",
+          "ls_run_depth": 1,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "22880ceb-338d-4819-9071-a2f9fa68e7de",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.case.id": "MX-2048",
+          "otel.span.course.capture": "dual-otlp-smoke",
+          "otel.span.langfuse.observation.type": "tool",
+          "otel.span.langfuse.session.id": "mx-2048-otel-smoke-2026-12-02",
+          "otel.span.langfuse.trace.name": "meridian.otel.smoke",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "otel-smoke"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        }
+      },
+      "id": "00000000-0000-0000-6b6b-8a602237e3fa",
+      "is_root": false,
+      "latency_seconds": 0.0,
+      "metadata": {
+        "OTEL_SPAN_ID": "6b6b8a602237e3fa",
+        "OTEL_TRACE_ID": "b2af8fc88705525e052cd4bd688f76aa",
+        "ls_run_depth": 1,
+        "otel.resource.deployment.environment.name": "course-capture",
+        "otel.resource.service.instance.id": "22880ceb-338d-4819-9071-a2f9fa68e7de",
+        "otel.resource.service.name": "meridian-exceptions-desk",
+        "otel.resource.service.version": "0.1.0",
+        "otel.resource.telemetry.sdk.language": "python",
+        "otel.resource.telemetry.sdk.name": "opentelemetry",
+        "otel.resource.telemetry.sdk.version": "1.45.3",
+        "otel.span.case.id": "MX-2048",
+        "otel.span.course.capture": "dual-otlp-smoke",
+        "otel.span.langfuse.observation.type": "tool",
+        "otel.span.langfuse.session.id": "mx-2048-otel-smoke-2026-12-02",
+        "otel.span.langfuse.trace.name": "meridian.otel.smoke",
+        "otel.span.langfuse.trace.tags": [
+          "course-06",
+          "otel-smoke"
+        ],
+        "otel.span.langfuse.user.id": "meridian-ops-07"
+      },
+      "name": "verify_export_contract",
+      "parent_run_ids": [
+        "b2af8fc8-8705-525e-052c-d4bd688f76aa"
+      ],
+      "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+      "run_type": "tool",
+      "start_time": "2026-12-02T20:03:28.073730Z",
+      "status": "success",
+      "tags": [
+        "course-06",
+        "otel-smoke"
+      ],
+      "trace_id": "b2af8fc8-8705-525e-052c-d4bd688f76aa"
+    }
+  ],
+  "root_retrieved": {
+    "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/b2af8fc8-8705-525e-052c-d4bd688f76aa/run/b2af8fc8-8705-525e-052c-d4bd688f76aa?start_time=2026-12-02T20:03:28.073730Z",
+    "dotted_order": "20261202T200328073731Zb2af8fc8-8705-525e-052c-d4bd688f76aa",
+    "end_time": "2026-12-02T20:03:28.073730Z",
+    "extra": {
+      "metadata": {
+        "OTEL_SPAN_ID": "bc4450e0edc06ab9",
+        "OTEL_TRACE_ID": "b2af8fc88705525e052cd4bd688f76aa",
+        "ls_run_depth": 0,
+        "otel.resource.deployment.environment.name": "course-capture",
+        "otel.resource.service.instance.id": "22880ceb-338d-4819-9071-a2f9fa68e7de",
+        "otel.resource.service.name": "meridian-exceptions-desk",
+        "otel.resource.service.version": "0.1.0",
+        "otel.resource.telemetry.sdk.language": "python",
+        "otel.resource.telemetry.sdk.name": "opentelemetry",
+        "otel.resource.telemetry.sdk.version": "1.45.3",
+        "otel.span.case.id": "MX-2048",
+        "otel.span.course.capture": "dual-otlp-smoke",
+        "otel.span.langfuse.observation.type": "chain",
+        "otel.span.langfuse.session.id": "mx-2048-otel-smoke-2026-12-02",
+        "otel.span.langfuse.trace.name": "meridian.otel.smoke",
+        "otel.span.langfuse.trace.tags": [
+          "course-06",
+          "otel-smoke"
+        ],
+        "otel.span.langfuse.user.id": "meridian-ops-07"
+      }
+    },
+    "id": "b2af8fc8-8705-525e-052c-d4bd688f76aa",
+    "is_root": true,
+    "latency_seconds": 0.0,
+    "metadata": {
+      "OTEL_SPAN_ID": "bc4450e0edc06ab9",
+      "OTEL_TRACE_ID": "b2af8fc88705525e052cd4bd688f76aa",
+      "ls_run_depth": 0,
+      "otel.resource.deployment.environment.name": "course-capture",
+      "otel.resource.service.instance.id": "22880ceb-338d-4819-9071-a2f9fa68e7de",
+      "otel.resource.service.name": "meridian-exceptions-desk",
+      "otel.resource.service.version": "0.1.0",
+      "otel.resource.telemetry.sdk.language": "python",
+      "otel.resource.telemetry.sdk.name": "opentelemetry",
+      "otel.resource.telemetry.sdk.version": "1.45.3",
+      "otel.span.case.id": "MX-2048",
+      "otel.span.course.capture": "dual-otlp-smoke",
+      "otel.span.langfuse.observation.type": "chain",
+      "otel.span.langfuse.session.id": "mx-2048-otel-smoke-2026-12-02",
+      "otel.span.langfuse.trace.name": "meridian.otel.smoke",
+      "otel.span.langfuse.trace.tags": [
+        "course-06",
+        "otel-smoke"
+      ],
+      "otel.span.langfuse.user.id": "meridian-ops-07"
+    },
+    "name": "meridian.otel.smoke",
+    "parent_run_ids": [],
+    "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+    "run_type": "chain",
+    "start_time": "2026-12-02T20:03:28.073730Z",
+    "status": "success",
+    "tags": [
+      "course-06",
+      "otel-smoke"
+    ],
+    "trace_id": "b2af8fc8-8705-525e-052c-d4bd688f76aa"
+  },
+  "routing": {
+    "agent_id": "meridian-exceptions",
+    "environment": "local",
+    "project_variable_present": false,
+    "schema_version": 1,
+    "session_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2"
+  },
+  "schema_version": 1,
+  "ui_url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/b2af8fc8-8705-525e-052c-d4bd688f76aa/run/b2af8fc8-8705-525e-052c-d4bd688f76aa?start_time=2026-12-02T20%3A03%3A28.073730%2B00%3A00"
+}

@@ -1,0 +1,8 @@
+flowchart LR
+    A["LangGraph application\nOTel traces"] --> B["CloudWatch GenAI observability\nlatency · usage · errors"]
+    C["Bedrock runtime"] --> D["Model invocation logging\nrequests and responses"]
+    D --> E["CloudWatch Logs"]
+    D --> F["Amazon S3"]
+    B --> G["CloudWatch alarms\noperational thresholds"]
+    H["NO EJECUTADO\nDiagrama basado en documentación AWS"]
+

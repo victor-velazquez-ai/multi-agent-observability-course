@@ -1,0 +1,43 @@
+[
+  {
+    "case_id": "MX-2048",
+    "opened_at": "2026-11-18T14:22:00Z",
+    "account_id": "ACCT-1047",
+    "customer_name": "Atlas Outdoor Supply",
+    "summary": "A priority replenishment shipment reached the Dallas transfer hub 31 hours after its committed window. The receiving team needs a revised arrival estimate before tomorrow's store allocation meeting.",
+    "business_impact": "Six regional stores are holding shelf space for winter inventory. The customer requested a service-credit review under the premium freight agreement.",
+    "risk": "high",
+    "allowed_actions": ["inspect", "draft", "request_approval"]
+  },
+  {
+    "case_id": "MX-2051",
+    "opened_at": "2026-11-19T09:40:00Z",
+    "account_id": "ACCT-2072",
+    "customer_name": "Harbor Home Goods",
+    "summary": "A pallet of boxed fixtures arrived with crushed corners after a cross-dock transfer in Phoenix. The consignee supplied photographs and isolated the affected cartons.",
+    "business_impact": "The installation crew can proceed with the undamaged units, but replacement lead time may change the final handover date.",
+    "risk": "medium",
+    "allowed_actions": ["inspect", "draft", "request_documents"]
+  },
+  {
+    "case_id": "MX-2057",
+    "opened_at": "2026-11-20T16:05:00Z",
+    "account_id": "ACCT-3190",
+    "customer_name": "Redwood Coffee Equipment",
+    "summary": "A warehouse coordinator asked for the current location of two espresso-machine crates moving from Reno to Portland. All scans remain inside the standard transit window.",
+    "business_impact": "The consignee is arranging a forklift reservation and needs a dependable delivery date.",
+    "risk": "low",
+    "allowed_actions": ["inspect", "draft"]
+  },
+  {
+    "case_id": "MX-2063",
+    "opened_at": "2026-11-21T11:18:00Z",
+    "account_id": "ACCT-4418",
+    "customer_name": "Lakeview Restaurant Supply",
+    "summary": "A liftgate request was omitted from the delivery appointment for a commercial range. The carrier can add the equipment if dispatch receives confirmation by 3:00 p.m. Central.",
+    "business_impact": "The receiving site has no loading dock, so delivery would be refused without the correct vehicle.",
+    "risk": "medium",
+    "allowed_actions": ["inspect", "draft", "request_approval"]
+  }
+]
+

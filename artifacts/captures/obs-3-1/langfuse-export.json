@@ -1,0 +1,6 @@
+{
+  "fabricated_ui": false,
+  "message": "No vendor export exists; the offline replay is shown and labeled.",
+  "status": "pending_vendor_credentials",
+  "vendor": "langfuse"
+}

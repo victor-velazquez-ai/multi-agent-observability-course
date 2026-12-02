@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "bytes": 92,
+      "path": "command.txt",
+      "sha256": "acd13f257425cd7b2b77fe4bd99d8d84f6f714c7417c297b86a8f7e0c68e6af3"
+    },
+    {
+      "bytes": 178,
+      "path": "langsmith-export.json",
+      "sha256": "6a0ba6cdcfa7955a78602dedb902cef51f31b26273ed6c74ea1859308ad84073"
+    },
+    {
+      "bytes": 4670,
+      "path": "replay.json",
+      "sha256": "cdd091b1bf36f6a4db5ccc9fd0abaa4701fd582be05d65b0e3dd739f98408951"
+    },
+    {
+      "bytes": 103,
+      "path": "routing.json",
+      "sha256": "1c3bcf06af01b1da49588f1b87a7f8c88542961f880f26167b8dbe815daebfbf"
+    },
+    {
+      "bytes": 1673,
+      "path": "run.json",
+      "sha256": "02dd37b5235b42851ad48819d1185fe23cfc09832b70fcd6416f2402c9ce33d6"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 111,
+      "path": "stdout.txt",
+      "sha256": "611b560cb50cabe91455cc91f89e5b799b51f854a604df5acb4ae567fde0c1ec"
+    }
+  ],
+  "package_sha256": "ea7626beeec9b3b28e5bcba1875720a55dbea97a11571d731301de9b1d7ab097",
+  "schema_version": 1
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "case_id": "MX-2048",
+    "channel": "email",
+    "sent_at": "2026-11-20T13:31:00Z",
+    "sender_role": "account coordinator",
+    "subject": "Revised arrival window for shipment SHP-772904",
+    "body": "Atlas team, the Dallas capacity desk moved your freight to the next Austin departure. The carrier accepted a Friday 4:30 p.m. Central delivery appointment. We are separately reviewing the requested service credit and will not represent it as approved until finance completes its review."
+  },
+  {
+    "case_id": "MX-2051",
+    "channel": "portal",
+    "sent_at": "2026-11-20T18:05:00Z",
+    "sender_role": "claims coordinator",
+    "subject": "Documents received for SHP-773118",
+    "body": "The four consignee photographs are attached to the case. Please retain the damaged cartons until the carrier confirms whether a local inspection is required."
+  },
+  {
+    "case_id": "MX-2063",
+    "channel": "sms",
+    "sent_at": "2026-11-21T17:12:00Z",
+    "sender_role": "dispatch coordinator",
+    "subject": "Liftgate confirmation needed",
+    "body": "Dispatch can add a liftgate-equipped vehicle to tomorrow's appointment. Reply through the operations portal before 3:00 p.m. Central so the carrier can hold the equipment."
+  }
+]
+

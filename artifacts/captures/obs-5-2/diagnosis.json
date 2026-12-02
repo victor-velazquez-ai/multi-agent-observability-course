@@ -1,0 +1,17 @@
+{
+  "baseline_input_tokens": 418,
+  "baseline_prompt_version": "v1",
+  "first_divergence_agent": "meridian-billing",
+  "first_divergence_prompt_version": "v2",
+  "first_divergence_span_id": "0000000000000022",
+  "fixed_input_tokens": 441,
+  "fixed_prompt_version": "v3",
+  "incident_id": "OBS-INC-001",
+  "incident_input_tokens": 1036,
+  "input_token_delta": 618,
+  "input_token_ratio": 2.4785,
+  "narratable_metrics": false,
+  "response_opened_during_search": false,
+  "source": "deterministic_offline_fixture",
+  "verification_status": "returned_toward_baseline"
+}

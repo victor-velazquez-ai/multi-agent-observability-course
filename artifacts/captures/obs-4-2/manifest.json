@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "bytes": 709,
+      "path": "backend-matrix.json",
+      "sha256": "d31b69d5d1a3a5ac38e31f6b74c035c56ba3ef76dcf7719d84d10a5995695d87"
+    },
+    {
+      "bytes": 92,
+      "path": "command.txt",
+      "sha256": "f18414359eed7607c572e5f7739f042b91b181d26c8e1d348376c546178af20f"
+    },
+    {
+      "bytes": 1558,
+      "path": "run.json",
+      "sha256": "d5b5982e78625c8763b1e901a3efbbf013b9c5beead660b41656c6fc586a053c"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 352,
+      "path": "stdout.txt",
+      "sha256": "23f05490c51d4d7651f47e5f885ae6f0dd7408a9e835f61c34e6f7c95afd7674"
+    }
+  ],
+  "package_sha256": "fbc863c010e44acee597e66637bd5f70363724d66f353db165debf54530d59a0",
+  "schema_version": 1
+}

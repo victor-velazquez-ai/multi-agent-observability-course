@@ -1,0 +1,24 @@
+[
+  {
+    "policy_id": "ML-PREM-2026-04",
+    "title": "Premium Freight Service Credits",
+    "effective_date": "2026-04-01",
+    "summary": "Section 7.2 permits a credit review when a carrier-caused delay exceeds twelve hours beyond the committed window. The review considers the freight charge, documented business impact, and prior credits on the account.",
+    "approval_rule": "Any proposed credit above USD 1,500 requires finance approval. Operations staff may prepare a recommendation but may not post the credit."
+  },
+  {
+    "policy_id": "ML-COMMS-2026-02",
+    "title": "Customer Exception Communications",
+    "effective_date": "2026-02-15",
+    "summary": "Messages must distinguish a confirmed carrier event from an internal review. Revised arrival times should include the time zone and source of confirmation.",
+    "approval_rule": "A draft may describe a requested credit, but it must not state or imply approval until the finance record changes to approved."
+  },
+  {
+    "policy_id": "ML-CLAIMS-2026-07",
+    "title": "Freight Damage Intake",
+    "effective_date": "2026-07-10",
+    "summary": "The consignee should isolate affected goods, retain packaging, and provide clear photographs before disposal. Replacement commitments depend on inventory and carrier liability review.",
+    "approval_rule": "Claims staff may request documentation. Only the claims manager can authorize disposal or a settlement."
+  }
+]
+

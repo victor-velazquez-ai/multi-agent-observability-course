@@ -1,0 +1,53 @@
+[
+  {
+    "case_id": "MX-2048",
+    "shipment_id": "SHP-772904",
+    "carrier": "Canyon State Freight",
+    "service_level": "Priority 18",
+    "origin": "Denver, CO",
+    "destination": "Austin, TX",
+    "status": "delayed at transfer hub",
+    "delay_hours": 31,
+    "committed_transit_hours": 18,
+    "latest_scan": "Dallas, TX — trailer unloaded at Door 42",
+    "latest_scan_at": "2026-11-19T21:47:00Z",
+    "revised_eta": "2026-11-21T16:30:00-06:00",
+    "timeline": [
+      "2026-11-18 15:06 UTC — Pickup completed in Denver; seal 849221 recorded.",
+      "2026-11-19 01:42 UTC — Linehaul departed Denver 48 minutes behind schedule.",
+      "2026-11-19 18:15 UTC — Arrival scan posted at the Dallas transfer hub.",
+      "2026-11-19 21:47 UTC — Freight unloaded at Door 42; connecting trailer already closed.",
+      "2026-11-20 13:10 UTC — Capacity desk assigned the next Austin departure.",
+      "2026-11-20 15:25 UTC — Revised delivery appointment accepted for Friday afternoon."
+    ]
+  },
+  {
+    "case_id": "MX-2051",
+    "shipment_id": "SHP-773118",
+    "carrier": "Mesa Parcel & Freight",
+    "service_level": "Standard LTL",
+    "origin": "Fresno, CA",
+    "destination": "Scottsdale, AZ",
+    "status": "exception review",
+    "delay_hours": 7,
+    "committed_transit_hours": 30,
+    "latest_scan": "Phoenix, AZ — damage inspection completed",
+    "latest_scan_at": "2026-11-20T17:32:00Z",
+    "revised_eta": "2026-11-22T10:00:00-07:00"
+  },
+  {
+    "case_id": "MX-2057",
+    "shipment_id": "SHP-773405",
+    "carrier": "Sierra Northwest Lines",
+    "service_level": "Two-Day Freight",
+    "origin": "Reno, NV",
+    "destination": "Portland, OR",
+    "status": "in transit",
+    "delay_hours": 0,
+    "committed_transit_hours": 44,
+    "latest_scan": "Klamath Falls, OR — northbound departure",
+    "latest_scan_at": "2026-11-21T03:55:00Z",
+    "revised_eta": "2026-11-22T13:00:00-08:00"
+  }
+]
+

@@ -1,0 +1,21 @@
+{
+  "attributes": {
+    "gen_ai.agent.name": "meridian-billing",
+    "gen_ai.conversation.id": "mx-2048-review-2026-12-02",
+    "gen_ai.operation.name": "chat",
+    "gen_ai.prompt.name": "meridian-billing-specialist",
+    "gen_ai.prompt.version": "v1",
+    "gen_ai.provider.name": "openai",
+    "gen_ai.request.model": "gpt-6-luna",
+    "gen_ai.response.model": "gpt-6-luna",
+    "gen_ai.usage.input_tokens": 418,
+    "gen_ai.usage.output_tokens": 82
+  },
+  "genai_semantic_conventions_stability": "Development",
+  "metrics_source": "deterministic_offline_fixture",
+  "name": "chat gpt-6-luna",
+  "narratable_metrics": false,
+  "otel_tracing_stability": "Stable",
+  "span_id": "d3552252a0ce499d",
+  "trace_id": "193cd763ccb23567afed1cd173042c66"
+}

@@ -1,0 +1,9 @@
+[gpt-6-luna]
+effective_date = "2026-12-02"
+currency = "USD"
+per_million_uncached_input = 0.10
+per_million_cached_read = 0.01
+per_million_cache_write = 0.125
+per_million_output = 0.50
+source = "https://developers.openai.com/api/docs/models/gpt-6-luna"
+

@@ -1,0 +1,1 @@
+uv run --frozen python -m obs_course.demos.obs_3_5 --capture-dir artifacts/captures/obs-3-5

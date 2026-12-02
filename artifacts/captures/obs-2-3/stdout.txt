@@ -1,0 +1,3 @@
+[obs-2-3] evidencia calculada
+trace_id=b2af8fc88705525e052cd4bd688f76aa
+dual_export=captured

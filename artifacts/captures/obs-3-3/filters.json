@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "session_id": "mx-2048-review-2026-12-02",
+      "tags": [
+        "course-06",
+        "baseline",
+        "mx-2048"
+      ],
+      "trace_id": "4f42532d494e432d3030312d4d582048",
+      "user_id": "meridian-ops-07"
+    },
+    {
+      "session_id": "mx-2048-review-2026-12-02",
+      "tags": [
+        "course-06",
+        "incident",
+        "mx-2048"
+      ],
+      "trace_id": "4f42532d494e432d3030312d4d582048",
+      "user_id": "meridian-ops-07"
+    },
+    {
+      "session_id": "mx-2048-review-2026-12-02",
+      "tags": [
+        "course-06",
+        "fixed",
+        "mx-2048"
+      ],
+      "trace_id": "4f42532d494e432d3030312d4d582048",
+      "user_id": "meridian-ops-07"
+    }
+  ],
+  "session_match_count": 3,
+  "stable_session_not_trace_id": true,
+  "user_match_count": 3
+}

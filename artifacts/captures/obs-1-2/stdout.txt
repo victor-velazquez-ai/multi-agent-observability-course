@@ -1,0 +1,12 @@
+[obs-1-2] evidencia calculada
+root: meridian.exception.resolve
+  agent: invoke_agent meridian-supervisor
+    tool: execute_tool tracking-specialist
+      agent: invoke_agent meridian-tracking
+        generation: chat gpt-6-luna
+    tool: execute_tool billing-specialist
+      agent: invoke_agent meridian-billing
+        generation: chat gpt-6-luna
+    tool: execute_tool communication-specialist
+      agent: invoke_agent meridian-communication
+        generation: chat gpt-6-luna

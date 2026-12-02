@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "neutral OTLP/HTTP",
+    "langfuse": "yes, traces v4",
+    "langsmith": "yes, OTLP endpoint"
+  },
+  {
+    "criterion": "LangGraph integration",
+    "langfuse": "CallbackHandler",
+    "langsmith": "native tracing"
+  },
+  {
+    "criterion": "routing shown",
+    "langfuse": "project keys",
+    "langsmith": "agent ID + environment"
+  },
+  {
+    "criterion": "prompt workflow in course",
+    "langfuse": "version link + compile",
+    "langsmith": "not evaluated here"
+  },
+  {
+    "criterion": "free-plan retention verified",
+    "langfuse": "30 days access",
+    "langsmith": "14 days base traces"
+  },
+  {
+    "criterion": "winner",
+    "langfuse": "none",
+    "langsmith": "none"
+  }
+]

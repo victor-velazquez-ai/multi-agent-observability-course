@@ -1,0 +1,7 @@
+[obs-4-2] evidencia calculada
+neutral OTLP/HTTP: yes, traces v4 | yes, OTLP endpoint
+LangGraph integration: CallbackHandler | native tracing
+routing shown: project keys | agent ID + environment
+prompt workflow in course: version link + compile | not evaluated here
+free-plan retention verified: 30 days access | 14 days base traces
+winner: none | none

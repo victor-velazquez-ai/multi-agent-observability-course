@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "bytes": 383,
+      "path": "aws-diagram.mmd",
+      "sha256": "dad34abd8fa7e3d700c70ccbde511ae112cb6602ad028023712964f64edb9ffb"
+    },
+    {
+      "bytes": 380,
+      "path": "aws-evidence.json",
+      "sha256": "7895b61deeafb0a8e30e309546c058bb9c40de408822bcee5c0037f678c78363"
+    },
+    {
+      "bytes": 92,
+      "path": "command.txt",
+      "sha256": "5e68925876d0799abf1c0fdf4c3fe04c0f207a783fe8ed69b9e112ba319cf338"
+    },
+    {
+      "bytes": 1549,
+      "path": "run.json",
+      "sha256": "f82ecf700fceef6604842a8e3a093844a97f563a54634416d75e78710eed0a3c"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 84,
+      "path": "stdout.txt",
+      "sha256": "3f59d43413a77c4fb54e99638175116ddd11c77d1c65e82f7173af2e084e2539"
+    }
+  ],
+  "package_sha256": "add88b25547002c0ba2c36396a95f3f05a5a770a8f667b63469da1b057ea96f4",
+  "schema_version": 1
+}

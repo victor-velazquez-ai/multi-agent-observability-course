@@ -1,0 +1,3 @@
+[obs-2-2] evidencia calculada
+linked: one_trace=True correct_parent=True
+broken: one_trace=False

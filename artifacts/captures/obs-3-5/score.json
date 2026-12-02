@@ -1,0 +1,8 @@
+{
+  "comment": "Correct outcome, but duplicated context requires review.",
+  "data_type": "BOOLEAN",
+  "name": "operator_helpful",
+  "source": "course_fixture_until_vendor_export",
+  "trace_id": "4f42532d494e432d3030312d4d582048",
+  "value": 0
+}
