@@ -2,4 +2,4 @@
 meridian-billing-specialist v1 chars=695
 meridian-billing-specialist v2 chars=1733
 meridian-billing-specialist v3 chars=726
-vendor=pending_vendor_credentials
+vendor=captured

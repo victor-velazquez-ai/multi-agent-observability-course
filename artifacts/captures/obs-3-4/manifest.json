@@ -6,14 +6,24 @@
       "sha256": "5c46e2e3d3d6ff996f37542e1dff56bf534f13db1440e09f94e2895a630be643"
     },
     {
-      "bytes": 935,
-      "path": "prompts.json",
-      "sha256": "2902d888fabf39db4d43bcd95e1aeb9f9a664da31046748724db8e4b07303ac8"
+      "bytes": 174620,
+      "path": "langfuse-prompt-link.png",
+      "sha256": "8c0dc809f5f82aa6cf73aa8326b769e1c7293aa7fcbb733d5e060bf77e6b3efc"
     },
     {
-      "bytes": 1604,
+      "bytes": 51965,
+      "path": "linked-trace-v2.json",
+      "sha256": "8507daf93726ae487da9f3b41647ac4cfe5fc94dc716a46f85616a4ed10a34dc"
+    },
+    {
+      "bytes": 4700,
+      "path": "prompts.json",
+      "sha256": "2beccba711c3de552e7ddd3409679eca950b929543f441a997fb8ae94518a084"
+    },
+    {
+      "bytes": 1731,
       "path": "run.json",
-      "sha256": "a889b7949f2ae800cf3c9ac7b6bf0c3b67cd736d4ef2769e516bc75192e566f5"
+      "sha256": "2d9359a8872762be4de5edd739a0eb1f5b18eae8e6b0b09380c6ab303998a14b"
     },
     {
       "bytes": 0,
@@ -21,11 +31,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 188,
+      "bytes": 170,
       "path": "stdout.txt",
-      "sha256": "e213f906358eb69dcd2ec6fa2728290d09ff00d1502128ea830a4900f8fe0987"
+      "sha256": "366a873a5958d706fb6be29e80e05d4d02357a21935cc1117a73498e5c593bf3"
     }
   ],
-  "package_sha256": "63971c278efc0e695b03a6171ff25f0586e7e70e0202241bd67537c4ca0d3fc3",
+  "package_sha256": "f6cefbb9ff2cc783b131b1f6966254d1f49b55860e1979d48c5f99480d9579cc",
   "schema_version": 1
 }

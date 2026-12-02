@@ -1,0 +1,32 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_read_tokens": 0,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ce9b1e3e41b5b26006b107cb39efc87d1a82699191fe3effb",
+      "phase": "final_answer",
+      "text": "{\n  \"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\",\n  \"reason\": \"Under the approval rule, any proposed credit above USD 1,500 requires finance approval. The request is for invoice INV-7781, covered by contract reference ML-PREM-2026-04 section 7.2.\",\n  \"requires_human_review\": true\n}",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.31e-05,
+  "input_tokens": 176,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 111,
+  "request_hash": "752b134bf283b38a3a84713bb32d6ba32b95ff101df259dcb2cf5e5879e62d63",
+  "response_metadata": {
+    "created_at": 1796242611.0,
+    "finish_reason": "completed",
+    "id": "resp_0ce9b1e3e41b5b26006b107cb3687887d18b508ff766534b10",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  }
+}

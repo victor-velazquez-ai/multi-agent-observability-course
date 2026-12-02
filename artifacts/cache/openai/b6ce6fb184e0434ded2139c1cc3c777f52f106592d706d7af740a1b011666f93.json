@@ -1,0 +1,32 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_read_tokens": 0,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0127c7fd995d67c0006b107caca81c87d1b102c360d8ae0c86",
+      "phase": "final_answer",
+      "text": "{\"status\":\"delayed at transfer hub\",\"revised_eta\":\"2026-11-21T16:30:00-06:00\",\"evidence\":\"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.97e-05,
+  "input_tokens": 152,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 89,
+  "request_hash": "b6ce6fb184e0434ded2139c1cc3c777f52f106592d706d7af740a1b011666f93",
+  "response_metadata": {
+    "created_at": 1796242604.0,
+    "finish_reason": "completed",
+    "id": "resp_0127c7fd995d67c0006b107cac10a487d199fc89259da177c4",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  }
+}

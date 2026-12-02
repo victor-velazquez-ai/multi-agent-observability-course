@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "limit": 100
+  },
+  "schema_version": 1,
+  "scores": [
+    {
+      "comment": "Correct outcome, but duplicated context requires review.",
+      "configId": null,
+      "createdAt": "2026-12-02T20:43:13Z",
+      "dataType": "BOOLEAN",
+      "environment": "course-capture",
+      "id": "0db636a0-2637-53bd-93a4-d6c4d5246d11",
+      "metadata": {
+        "course": "06",
+        "incident": "OBS-INC-001"
+      },
+      "name": "operator_helpful",
+      "projectId": "cmx6ia4vh02dxad0jfi1hlz9f",
+      "source": "API",
+      "subject": {
+        "id": "4c025399bd86ab8fc9443a1172fc94ba",
+        "kind": "trace"
+      },
+      "timestamp": "2026-12-02T20:43:13.129000Z",
+      "updatedAt": "2026-12-02T20:43:12.192000Z",
+      "value": false
+    }
+  ],
+  "trace_id": "4c025399bd86ab8fc9443a1172fc94ba"
+}

@@ -6,14 +6,19 @@
       "sha256": "acd13f257425cd7b2b77fe4bd99d8d84f6f714c7417c297b86a8f7e0c68e6af3"
     },
     {
-      "bytes": 178,
+      "bytes": 74913,
       "path": "langsmith-export.json",
-      "sha256": "6a0ba6cdcfa7955a78602dedb902cef51f31b26273ed6c74ea1859308ad84073"
+      "sha256": "ee7b5067c6549c1db1445ca3fbdb9fdf0ed3eb00aa7f4fe79b682a08643a780d"
     },
     {
-      "bytes": 4670,
+      "bytes": 211892,
+      "path": "langsmith-trace.png",
+      "sha256": "a56012b18387a71c83c7a06d3854188126c62388969bd3e26f30d87207978d29"
+    },
+    {
+      "bytes": 5567,
       "path": "replay.json",
-      "sha256": "cdd091b1bf36f6a4db5ccc9fd0abaa4701fd582be05d65b0e3dd739f98408951"
+      "sha256": "e22666ba72891d79ad25ab3c7e9e79f8743916822fca10e4d6256ee0a0368aab"
     },
     {
       "bytes": 103,
@@ -21,9 +26,9 @@
       "sha256": "1c3bcf06af01b1da49588f1b87a7f8c88542961f880f26167b8dbe815daebfbf"
     },
     {
-      "bytes": 1673,
+      "bytes": 1797,
       "path": "run.json",
-      "sha256": "02dd37b5235b42851ad48819d1185fe23cfc09832b70fcd6416f2402c9ce33d6"
+      "sha256": "0109835a8f4d97e95ebade0a06bb94f2b9b0a48e323539392124e177fbbcae47"
     },
     {
       "bytes": 0,
@@ -31,11 +36,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 111,
+      "bytes": 93,
       "path": "stdout.txt",
-      "sha256": "611b560cb50cabe91455cc91f89e5b799b51f854a604df5acb4ae567fde0c1ec"
+      "sha256": "1c34bb879dfd712929820f3b3e9dd42219e7bacd61ef6bf11ba9b33a6ea7c387"
     }
   ],
-  "package_sha256": "ea7626beeec9b3b28e5bcba1875720a55dbea97a11571d731301de9b1d7ab097",
+  "package_sha256": "379d4584fbf64ebabe35e0e1030e30c93ca0c64c35e2582f9b528e9dab03ae6f",
   "schema_version": 1
 }

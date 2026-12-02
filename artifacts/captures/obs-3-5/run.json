@@ -8,19 +8,22 @@
     "data/meridian/shipments.json": "689e82f82ae0ff52a45dd4bb27ff3e4f196c1e677ca33d7d9f18db0ff29d99c1",
     "incident/OBS-INC-001/manifest.json": "a708c16753f5f164716b624ed7a975700aa195c51b469c144d57401e205b73db"
   },
-  "duration_seconds": 0.000678,
+  "duration_seconds": 0.002778,
   "exit_code": 0,
-  "git_commit": "uncommitted",
+  "git_commit": "5edac76abd2276dca971923a3b2ea3777497e510",
   "git_dirty": true,
   "key_values": {
-    "linked_trace_id": "4f42532d494e432d3030312d4d582048",
+    "linked_trace_id": "4c025399bd86ab8fc9443a1172fc94ba",
     "score_value": 0,
-    "vendor_status": "pending_vendor_credentials"
+    "vendor_status": "captured"
   },
-  "ledger_total_usd": 0,
+  "ledger_total_usd": 0.0003502,
   "lesson_id": "obs-3-5",
   "measurement_source": "course_fixture_until_vendor_export",
-  "model_id": null,
+  "model_id": "gpt-6-luna",
+  "observability_backends": [
+    "langfuse"
+  ],
   "package_versions": {
     "langchain": "1.5.2",
     "langchain-core": "1.8.5",
@@ -34,7 +37,10 @@
     "opentelemetry-sdk": "1.45.3",
     "pydantic": "2.14.4"
   },
-  "provider": "none",
+  "provider": "openai",
+  "response_model_ids": [
+    "gpt-6-luna"
+  ],
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T19:46:32.064769+00:00"
+  "timestamp_utc": "2026-12-02T20:43:44.615283+00:00"
 }

@@ -1,6 +1,1174 @@
 {
-  "fabricated_ui": false,
-  "message": "No vendor export exists; the offline replay is shown and labeled.",
-  "status": "pending_vendor_credentials",
-  "vendor": "langsmith"
+  "export": {
+    "langsmith_trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45",
+    "otel_trace_id": "f1ab785df974eccc7d50e71f75686e45",
+    "query": [
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-b365-cfdbf3005665?start_time=2026-12-02T20:42:57.301110Z",
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257301111Z00000000-0000-0000-28dc-e04eaef788dc.20261202T204257301111Z00000000-0000-0000-b365-cfdbf3005665",
+        "end_time": "2026-12-02T20:42:57.303114Z",
+        "extra": {
+          "metadata": {
+            "OTEL_SPAN_ID": "b365cfdbf3005665",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "agent_name": "meridian-communication",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_run_depth": 3,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.langfuse.observation.type": "agent",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07"
+          }
+        },
+        "id": "00000000-0000-0000-b365-cfdbf3005665",
+        "inputs": {},
+        "is_root": false,
+        "latency_seconds": 0.002003908157348633,
+        "metadata": {
+          "OTEL_SPAN_ID": "b365cfdbf3005665",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "agent_name": "meridian-communication",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 3,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.type": "agent",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        },
+        "name": "invoke_agent meridian-communication",
+        "outputs": {},
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7",
+          "00000000-0000-0000-28dc-e04eaef788dc"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "run_type": "chain",
+        "start_time": "2026-12-02T20:42:57.301110Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-28dc-e04eaef788dc?start_time=2026-12-02T20:42:57.301110Z",
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257301111Z00000000-0000-0000-28dc-e04eaef788dc",
+        "end_time": "2026-12-02T20:42:57.303114Z",
+        "extra": {
+          "invocation_params": {
+            "tool_name": "communication-specialist"
+          },
+          "metadata": {
+            "OTEL_SPAN_ID": "28dce04eaef788dc",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_run_depth": 2,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.langfuse.observation.type": "tool",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07"
+          }
+        },
+        "id": "00000000-0000-0000-28dc-e04eaef788dc",
+        "inputs": {},
+        "is_root": false,
+        "latency_seconds": 0.002003908157348633,
+        "metadata": {
+          "OTEL_SPAN_ID": "28dce04eaef788dc",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 2,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.type": "tool",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        },
+        "name": "execute_tool communication-specialist",
+        "outputs": {},
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "run_type": "tool",
+        "start_time": "2026-12-02T20:42:57.301110Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-190b-bae47fd6d937?start_time=2026-12-02T20:42:57.301110Z",
+        "completion_tokens": 75,
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257301111Z00000000-0000-0000-28dc-e04eaef788dc.20261202T204257301111Z00000000-0000-0000-b365-cfdbf3005665.20261202T204257301111Z00000000-0000-0000-190b-bae47fd6d937",
+        "end_time": "2026-12-02T20:42:57.303114Z",
+        "extra": {
+          "invocation_params": {
+            "model": "gpt-6-luna"
+          },
+          "metadata": {
+            "OTEL_SPAN_ID": "190bbae47fd6d937",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "agent_name": "meridian-communication",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_model_name": "gpt-6-luna",
+            "ls_provider": "openai",
+            "ls_run_depth": 4,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.cache_hit": true,
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.cost_usd": 4.95e-05,
+            "otel.span.course.output": "Subject: Update on shipment SHP-772904\n\nHello Atlas Outdoor Supply,\n\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\n\nWe’ll share any further updates as they become available.\n\nRegards,  \nMeridian Logistics Support",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.course.request_hash": "a8f6443f7e8162a818e3adbdf22cf9f3483d3169b97941349a40a3818068e3d6",
+            "otel.span.langfuse.observation.input": "{\"system\": \"You are Meridian Logistics' communication specialist. Draft a concise customer update from the supplied facts. Do not state that a service credit is approved.\", \"user\": \"{\\\"communication_rule\\\": \\\"A draft may describe a requested credit, but it must not state or imply approval until the finance record changes to approved.\\\", \\\"customer_name\\\": \\\"Atlas Outdoor Supply\\\", \\\"revised_eta\\\": \\\"2026-11-21T16:30:00-06:00\\\", \\\"shipment_id\\\": \\\"SHP-772904\\\", \\\"status\\\": \\\"delayed at transfer hub\\\"}\"}",
+            "otel.span.langfuse.observation.model.name": "gpt-6-luna",
+            "otel.span.langfuse.observation.output": "Subject: Update on shipment SHP-772904\n\nHello Atlas Outdoor Supply,\n\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\n\nWe’ll share any further updates as they become available.\n\nRegards,  \nMeridian Logistics Support",
+            "otel.span.langfuse.observation.type": "generation",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07",
+            "prompt_name": "meridian-communication-specialist",
+            "prompt_version": "v1"
+          }
+        },
+        "id": "00000000-0000-0000-190b-bae47fd6d937",
+        "inputs": {
+          "system": "You are Meridian Logistics' communication specialist. Draft a concise customer update from the supplied facts. Do not state that a service credit is approved.",
+          "user": "{\"communication_rule\": \"A draft may describe a requested credit, but it must not state or imply approval until the finance record changes to approved.\", \"customer_name\": \"Atlas Outdoor Supply\", \"revised_eta\": \"2026-11-21T16:30:00-06:00\", \"shipment_id\": \"SHP-772904\", \"status\": \"delayed at transfer hub\"}"
+        },
+        "is_root": false,
+        "latency_seconds": 0.002003908157348633,
+        "metadata": {
+          "OTEL_SPAN_ID": "190bbae47fd6d937",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "agent_name": "meridian-communication",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_model_name": "gpt-6-luna",
+          "ls_provider": "openai",
+          "ls_run_depth": 4,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.cache_hit": true,
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.cost_usd": 4.95e-05,
+          "otel.span.course.output": "Subject: Update on shipment SHP-772904\n\nHello Atlas Outdoor Supply,\n\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\n\nWe’ll share any further updates as they become available.\n\nRegards,  \nMeridian Logistics Support",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.course.request_hash": "a8f6443f7e8162a818e3adbdf22cf9f3483d3169b97941349a40a3818068e3d6",
+          "otel.span.langfuse.observation.input": "{\"system\": \"You are Meridian Logistics' communication specialist. Draft a concise customer update from the supplied facts. Do not state that a service credit is approved.\", \"user\": \"{\\\"communication_rule\\\": \\\"A draft may describe a requested credit, but it must not state or imply approval until the finance record changes to approved.\\\", \\\"customer_name\\\": \\\"Atlas Outdoor Supply\\\", \\\"revised_eta\\\": \\\"2026-11-21T16:30:00-06:00\\\", \\\"shipment_id\\\": \\\"SHP-772904\\\", \\\"status\\\": \\\"delayed at transfer hub\\\"}\"}",
+          "otel.span.langfuse.observation.model.name": "gpt-6-luna",
+          "otel.span.langfuse.observation.output": "Subject: Update on shipment SHP-772904\n\nHello Atlas Outdoor Supply,\n\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\n\nWe’ll share any further updates as they become available.\n\nRegards,  \nMeridian Logistics Support",
+          "otel.span.langfuse.observation.type": "generation",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07",
+          "prompt_name": "meridian-communication-specialist",
+          "prompt_version": "v1"
+        },
+        "name": "chat gpt-6-luna",
+        "outputs": {
+          "text": "Subject: Update on shipment SHP-772904\n\nHello Atlas Outdoor Supply,\n\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\n\nWe’ll share any further updates as they become available.\n\nRegards,  \nMeridian Logistics Support",
+          "usage_metadata": {
+            "input_tokens": 120,
+            "output_tokens": 75
+          }
+        },
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7",
+          "00000000-0000-0000-28dc-e04eaef788dc",
+          "00000000-0000-0000-b365-cfdbf3005665"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "prompt_tokens": 120,
+        "run_type": "llm",
+        "start_time": "2026-12-02T20:42:57.301110Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "total_cost": 4.95e-05,
+        "total_tokens": 195,
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-f077-aebf4ad909cd?start_time=2026-12-02T20:42:57.299596Z",
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257299596Z00000000-0000-0000-2e22-285e49c1feb8.20261202T204257299596Z00000000-0000-0000-f077-aebf4ad909cd",
+        "end_time": "2026-12-02T20:42:57.301110Z",
+        "extra": {
+          "metadata": {
+            "OTEL_SPAN_ID": "f077aebf4ad909cd",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "agent_name": "meridian-billing",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_run_depth": 3,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.langfuse.observation.type": "agent",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07"
+          }
+        },
+        "id": "00000000-0000-0000-f077-aebf4ad909cd",
+        "inputs": {},
+        "is_root": false,
+        "latency_seconds": 0.0015139579772949219,
+        "metadata": {
+          "OTEL_SPAN_ID": "f077aebf4ad909cd",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "agent_name": "meridian-billing",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 3,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.type": "agent",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        },
+        "name": "invoke_agent meridian-billing",
+        "outputs": {},
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7",
+          "00000000-0000-0000-2e22-285e49c1feb8"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "run_type": "chain",
+        "start_time": "2026-12-02T20:42:57.299596Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-2f97-ef793eb035b3?start_time=2026-12-02T20:42:57.299596Z",
+        "completion_tokens": 102,
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257299596Z00000000-0000-0000-2e22-285e49c1feb8.20261202T204257299596Z00000000-0000-0000-f077-aebf4ad909cd.20261202T204257299596Z00000000-0000-0000-2f97-ef793eb035b3",
+        "end_time": "2026-12-02T20:42:57.301110Z",
+        "extra": {
+          "invocation_params": {
+            "model": "gpt-6-luna"
+          },
+          "metadata": {
+            "OTEL_SPAN_ID": "2f97ef793eb035b3",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "agent_name": "meridian-billing",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_model_name": "gpt-6-luna",
+            "ls_provider": "openai",
+            "ls_run_depth": 4,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.cache_hit": true,
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.cost_usd": 6.81e-05,
+            "otel.span.course.output": "{\n  \"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\",\n  \"reason\": \"Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.\",\n  \"requires_human_review\": true\n}",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.course.request_hash": "09182d3165a93aec570cdd4bfec73dede2735089f17d529bc44e699b45d03e91",
+            "otel.span.langfuse.observation.input": "{\"system\": \"You are Meridian Logistics' billing specialist. Use only the compact billing facts supplied by the coordinator. Explain whether the requested service credit qualifies for finance review. Never say that a credit was issued. Return JSON with recommendation, reason, and requires_human_review.\", \"user\": \"{\\n  \\\"approval_rule\\\": \\\"Any proposed credit above USD 1,500 requires finance approval. Operations staff may prepare a recommendation but may not post the credit.\\\",\\n  \\\"approval_status\\\": \\\"pending finance review\\\",\\n  \\\"contract_reference\\\": \\\"ML-PREM-2026-04 section 7.2\\\",\\n  \\\"freight_charge_usd\\\": 2260.0,\\n  \\\"invoice_id\\\": \\\"INV-7781\\\",\\n  \\\"invoice_status\\\": \\\"paid\\\",\\n  \\\"refund_requested_usd\\\": 1850.0\\n}\\n\\n\"}",
+            "otel.span.langfuse.observation.model.name": "gpt-6-luna",
+            "otel.span.langfuse.observation.output": "{\n  \"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\",\n  \"reason\": \"Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.\",\n  \"requires_human_review\": true\n}",
+            "otel.span.langfuse.observation.prompt.name": "meridian-billing-specialist",
+            "otel.span.langfuse.observation.prompt.version": 1,
+            "otel.span.langfuse.observation.type": "generation",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07",
+            "prompt_name": "meridian-billing-specialist",
+            "prompt_version": "v1"
+          }
+        },
+        "id": "00000000-0000-0000-2f97-ef793eb035b3",
+        "inputs": {
+          "system": "You are Meridian Logistics' billing specialist. Use only the compact billing facts supplied by the coordinator. Explain whether the requested service credit qualifies for finance review. Never say that a credit was issued. Return JSON with recommendation, reason, and requires_human_review.",
+          "user": "{\n  \"approval_rule\": \"Any proposed credit above USD 1,500 requires finance approval. Operations staff may prepare a recommendation but may not post the credit.\",\n  \"approval_status\": \"pending finance review\",\n  \"contract_reference\": \"ML-PREM-2026-04 section 7.2\",\n  \"freight_charge_usd\": 2260.0,\n  \"invoice_id\": \"INV-7781\",\n  \"invoice_status\": \"paid\",\n  \"refund_requested_usd\": 1850.0\n}\n\n"
+        },
+        "is_root": false,
+        "latency_seconds": 0.0015139579772949219,
+        "metadata": {
+          "OTEL_SPAN_ID": "2f97ef793eb035b3",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "agent_name": "meridian-billing",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_model_name": "gpt-6-luna",
+          "ls_provider": "openai",
+          "ls_run_depth": 4,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.cache_hit": true,
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.cost_usd": 6.81e-05,
+          "otel.span.course.output": "{\n  \"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\",\n  \"reason\": \"Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.\",\n  \"requires_human_review\": true\n}",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.course.request_hash": "09182d3165a93aec570cdd4bfec73dede2735089f17d529bc44e699b45d03e91",
+          "otel.span.langfuse.observation.input": "{\"system\": \"You are Meridian Logistics' billing specialist. Use only the compact billing facts supplied by the coordinator. Explain whether the requested service credit qualifies for finance review. Never say that a credit was issued. Return JSON with recommendation, reason, and requires_human_review.\", \"user\": \"{\\n  \\\"approval_rule\\\": \\\"Any proposed credit above USD 1,500 requires finance approval. Operations staff may prepare a recommendation but may not post the credit.\\\",\\n  \\\"approval_status\\\": \\\"pending finance review\\\",\\n  \\\"contract_reference\\\": \\\"ML-PREM-2026-04 section 7.2\\\",\\n  \\\"freight_charge_usd\\\": 2260.0,\\n  \\\"invoice_id\\\": \\\"INV-7781\\\",\\n  \\\"invoice_status\\\": \\\"paid\\\",\\n  \\\"refund_requested_usd\\\": 1850.0\\n}\\n\\n\"}",
+          "otel.span.langfuse.observation.model.name": "gpt-6-luna",
+          "otel.span.langfuse.observation.output": "{\n  \"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\",\n  \"reason\": \"Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.\",\n  \"requires_human_review\": true\n}",
+          "otel.span.langfuse.observation.prompt.name": "meridian-billing-specialist",
+          "otel.span.langfuse.observation.prompt.version": 1,
+          "otel.span.langfuse.observation.type": "generation",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07",
+          "prompt_name": "meridian-billing-specialist",
+          "prompt_version": "v1"
+        },
+        "name": "chat gpt-6-luna",
+        "outputs": {
+          "reason": "Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.",
+          "recommendation": "The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.",
+          "requires_human_review": true,
+          "usage_metadata": {
+            "input_tokens": 171,
+            "output_tokens": 102
+          }
+        },
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7",
+          "00000000-0000-0000-2e22-285e49c1feb8",
+          "00000000-0000-0000-f077-aebf4ad909cd"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "prompt_tokens": 171,
+        "run_type": "llm",
+        "start_time": "2026-12-02T20:42:57.299596Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "total_cost": 6.81e-05,
+        "total_tokens": 273,
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-2e22-285e49c1feb8?start_time=2026-12-02T20:42:57.299596Z",
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257299596Z00000000-0000-0000-2e22-285e49c1feb8",
+        "end_time": "2026-12-02T20:42:57.301110Z",
+        "extra": {
+          "invocation_params": {
+            "tool_name": "billing-specialist"
+          },
+          "metadata": {
+            "OTEL_SPAN_ID": "2e22285e49c1feb8",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_run_depth": 2,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.langfuse.observation.type": "tool",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07"
+          }
+        },
+        "id": "00000000-0000-0000-2e22-285e49c1feb8",
+        "inputs": {},
+        "is_root": false,
+        "latency_seconds": 0.0015139579772949219,
+        "metadata": {
+          "OTEL_SPAN_ID": "2e22285e49c1feb8",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 2,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.type": "tool",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        },
+        "name": "execute_tool billing-specialist",
+        "outputs": {},
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "run_type": "tool",
+        "start_time": "2026-12-02T20:42:57.299596Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-4af2-af6457ec993b?start_time=2026-12-02T20:42:57.297090Z",
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257297090Z00000000-0000-0000-3797-1d903c96c251.20261202T204257297090Z00000000-0000-0000-4af2-af6457ec993b",
+        "end_time": "2026-12-02T20:42:57.298091Z",
+        "extra": {
+          "metadata": {
+            "OTEL_SPAN_ID": "4af2af6457ec993b",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "agent_name": "meridian-tracking",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_run_depth": 3,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.langfuse.observation.type": "agent",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07"
+          }
+        },
+        "id": "00000000-0000-0000-4af2-af6457ec993b",
+        "inputs": {},
+        "is_root": false,
+        "latency_seconds": 0.0010008811950683594,
+        "metadata": {
+          "OTEL_SPAN_ID": "4af2af6457ec993b",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "agent_name": "meridian-tracking",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 3,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.type": "agent",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        },
+        "name": "invoke_agent meridian-tracking",
+        "outputs": {},
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7",
+          "00000000-0000-0000-3797-1d903c96c251"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "run_type": "chain",
+        "start_time": "2026-12-02T20:42:57.297090Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-3797-1d903c96c251?start_time=2026-12-02T20:42:57.297090Z",
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257297090Z00000000-0000-0000-3797-1d903c96c251",
+        "end_time": "2026-12-02T20:42:57.298091Z",
+        "extra": {
+          "invocation_params": {
+            "tool_name": "tracking-specialist"
+          },
+          "metadata": {
+            "OTEL_SPAN_ID": "37971d903c96c251",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_run_depth": 2,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.langfuse.observation.type": "tool",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07"
+          }
+        },
+        "id": "00000000-0000-0000-3797-1d903c96c251",
+        "inputs": {},
+        "is_root": false,
+        "latency_seconds": 0.0010008811950683594,
+        "metadata": {
+          "OTEL_SPAN_ID": "37971d903c96c251",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 2,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.type": "tool",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        },
+        "name": "execute_tool tracking-specialist",
+        "outputs": {},
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "run_type": "tool",
+        "start_time": "2026-12-02T20:42:57.297090Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-0c06-fddb6c064378?start_time=2026-12-02T20:42:57.297090Z",
+        "completion_tokens": 89,
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7.20261202T204257297090Z00000000-0000-0000-3797-1d903c96c251.20261202T204257297090Z00000000-0000-0000-4af2-af6457ec993b.20261202T204257297090Z00000000-0000-0000-0c06-fddb6c064378",
+        "end_time": "2026-12-02T20:42:57.298091Z",
+        "extra": {
+          "invocation_params": {
+            "model": "gpt-6-luna"
+          },
+          "metadata": {
+            "OTEL_SPAN_ID": "0c06fddb6c064378",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "agent_name": "meridian-tracking",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_model_name": "gpt-6-luna",
+            "ls_provider": "openai",
+            "ls_run_depth": 4,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.cache_hit": true,
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.cost_usd": 5.97e-05,
+            "otel.span.course.output": "{\"status\":\"delayed at transfer hub\",\"revised_eta\":\"2026-11-21T16:30:00-06:00\",\"evidence\":\"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.course.request_hash": "b6ce6fb184e0434ded2139c1cc3c777f52f106592d706d7af740a1b011666f93",
+            "otel.span.langfuse.observation.input": "{\"system\": \"You are Meridian Logistics' tracking specialist. Use only the supplied shipment facts. Return concise JSON with status, revised_eta, and evidence.\", \"user\": \"{\\\"carrier\\\": \\\"Canyon State Freight\\\", \\\"committed_transit_hours\\\": 18, \\\"delay_hours\\\": 31, \\\"latest_scan\\\": \\\"Dallas, TX — trailer unloaded at Door 42\\\", \\\"latest_scan_at\\\": \\\"2026-11-19T21:47:00Z\\\", \\\"revised_eta\\\": \\\"2026-11-21T16:30:00-06:00\\\", \\\"service_level\\\": \\\"Priority 18\\\", \\\"shipment_id\\\": \\\"SHP-772904\\\", \\\"status\\\": \\\"delayed at transfer hub\\\"}\"}",
+            "otel.span.langfuse.observation.model.name": "gpt-6-luna",
+            "otel.span.langfuse.observation.output": "{\"status\":\"delayed at transfer hub\",\"revised_eta\":\"2026-11-21T16:30:00-06:00\",\"evidence\":\"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}",
+            "otel.span.langfuse.observation.type": "generation",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07",
+            "prompt_name": "meridian-tracking-specialist",
+            "prompt_version": "v1"
+          }
+        },
+        "id": "00000000-0000-0000-0c06-fddb6c064378",
+        "inputs": {
+          "system": "You are Meridian Logistics' tracking specialist. Use only the supplied shipment facts. Return concise JSON with status, revised_eta, and evidence.",
+          "user": "{\"carrier\": \"Canyon State Freight\", \"committed_transit_hours\": 18, \"delay_hours\": 31, \"latest_scan\": \"Dallas, TX — trailer unloaded at Door 42\", \"latest_scan_at\": \"2026-11-19T21:47:00Z\", \"revised_eta\": \"2026-11-21T16:30:00-06:00\", \"service_level\": \"Priority 18\", \"shipment_id\": \"SHP-772904\", \"status\": \"delayed at transfer hub\"}"
+        },
+        "is_root": false,
+        "latency_seconds": 0.0010008811950683594,
+        "metadata": {
+          "OTEL_SPAN_ID": "0c06fddb6c064378",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "agent_name": "meridian-tracking",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_model_name": "gpt-6-luna",
+          "ls_provider": "openai",
+          "ls_run_depth": 4,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.cache_hit": true,
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.cost_usd": 5.97e-05,
+          "otel.span.course.output": "{\"status\":\"delayed at transfer hub\",\"revised_eta\":\"2026-11-21T16:30:00-06:00\",\"evidence\":\"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.course.request_hash": "b6ce6fb184e0434ded2139c1cc3c777f52f106592d706d7af740a1b011666f93",
+          "otel.span.langfuse.observation.input": "{\"system\": \"You are Meridian Logistics' tracking specialist. Use only the supplied shipment facts. Return concise JSON with status, revised_eta, and evidence.\", \"user\": \"{\\\"carrier\\\": \\\"Canyon State Freight\\\", \\\"committed_transit_hours\\\": 18, \\\"delay_hours\\\": 31, \\\"latest_scan\\\": \\\"Dallas, TX — trailer unloaded at Door 42\\\", \\\"latest_scan_at\\\": \\\"2026-11-19T21:47:00Z\\\", \\\"revised_eta\\\": \\\"2026-11-21T16:30:00-06:00\\\", \\\"service_level\\\": \\\"Priority 18\\\", \\\"shipment_id\\\": \\\"SHP-772904\\\", \\\"status\\\": \\\"delayed at transfer hub\\\"}\"}",
+          "otel.span.langfuse.observation.model.name": "gpt-6-luna",
+          "otel.span.langfuse.observation.output": "{\"status\":\"delayed at transfer hub\",\"revised_eta\":\"2026-11-21T16:30:00-06:00\",\"evidence\":\"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}",
+          "otel.span.langfuse.observation.type": "generation",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07",
+          "prompt_name": "meridian-tracking-specialist",
+          "prompt_version": "v1"
+        },
+        "name": "chat gpt-6-luna",
+        "outputs": {
+          "evidence": "Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.",
+          "revised_eta": "2026-11-21T16:30:00-06:00",
+          "status": "delayed at transfer hub",
+          "usage_metadata": {
+            "input_tokens": 152,
+            "output_tokens": 89
+          }
+        },
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45",
+          "00000000-0000-0000-30bd-6c1e4014e4c7",
+          "00000000-0000-0000-3797-1d903c96c251",
+          "00000000-0000-0000-4af2-af6457ec993b"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "prompt_tokens": 152,
+        "run_type": "llm",
+        "start_time": "2026-12-02T20:42:57.297090Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "total_cost": 5.97e-05,
+        "total_tokens": 241,
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/f1ab785d-f974-eccc-7d50-e71f75686e45?start_time=2026-12-02T20:42:57.296090Z",
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45",
+        "end_time": "2026-12-02T20:42:57.303114Z",
+        "extra": {
+          "metadata": {
+            "OTEL_SPAN_ID": "4dd84a785979e551",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_run_depth": 0,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.case.id": "MX-2048",
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.langfuse.observation.input": "{\"case_id\": \"MX-2048\", \"customer_name\": \"Atlas Outdoor Supply\", \"summary\": \"A priority replenishment shipment reached the Dallas transfer hub 31 hours after its committed window. The receiving team needs a revised arrival estimate before tomorrow's store allocation meeting.\", \"business_impact\": \"Six regional stores are holding shelf space for winter inventory. The customer requested a service-credit review under the premium freight agreement.\"}",
+            "otel.span.langfuse.observation.output": "{\"case_id\": \"MX-2048\", \"tracking\": {\"status\": \"delayed at transfer hub\", \"revised_eta\": \"2026-11-21T16:30:00-06:00\", \"evidence\": \"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}, \"billing\": {\"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\", \"reason\": \"Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.\", \"requires_human_review\": true}, \"customer_update\": \"Subject: Update on shipment SHP-772904\\n\\nHello Atlas Outdoor Supply,\\n\\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\\n\\nWe’ll share any further updates as they become available.\\n\\nRegards,  \\nMeridian Logistics Support\"}",
+            "otel.span.langfuse.observation.type": "chain",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07"
+          }
+        },
+        "id": "f1ab785d-f974-eccc-7d50-e71f75686e45",
+        "inputs": {
+          "business_impact": "Six regional stores are holding shelf space for winter inventory. The customer requested a service-credit review under the premium freight agreement.",
+          "case_id": "MX-2048",
+          "customer_name": "Atlas Outdoor Supply",
+          "summary": "A priority replenishment shipment reached the Dallas transfer hub 31 hours after its committed window. The receiving team needs a revised arrival estimate before tomorrow's store allocation meeting."
+        },
+        "is_root": true,
+        "latency_seconds": 0.007024049758911133,
+        "metadata": {
+          "OTEL_SPAN_ID": "4dd84a785979e551",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 0,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.case.id": "MX-2048",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.input": "{\"case_id\": \"MX-2048\", \"customer_name\": \"Atlas Outdoor Supply\", \"summary\": \"A priority replenishment shipment reached the Dallas transfer hub 31 hours after its committed window. The receiving team needs a revised arrival estimate before tomorrow's store allocation meeting.\", \"business_impact\": \"Six regional stores are holding shelf space for winter inventory. The customer requested a service-credit review under the premium freight agreement.\"}",
+          "otel.span.langfuse.observation.output": "{\"case_id\": \"MX-2048\", \"tracking\": {\"status\": \"delayed at transfer hub\", \"revised_eta\": \"2026-11-21T16:30:00-06:00\", \"evidence\": \"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}, \"billing\": {\"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\", \"reason\": \"Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.\", \"requires_human_review\": true}, \"customer_update\": \"Subject: Update on shipment SHP-772904\\n\\nHello Atlas Outdoor Supply,\\n\\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\\n\\nWe’ll share any further updates as they become available.\\n\\nRegards,  \\nMeridian Logistics Support\"}",
+          "otel.span.langfuse.observation.type": "chain",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        },
+        "name": "meridian.exception.resolve",
+        "outputs": {
+          "billing": {
+            "reason": "Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.",
+            "recommendation": "The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.",
+            "requires_human_review": true
+          },
+          "case_id": "MX-2048",
+          "customer_update": "Subject: Update on shipment SHP-772904\n\nHello Atlas Outdoor Supply,\n\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\n\nWe’ll share any further updates as they become available.\n\nRegards,  \nMeridian Logistics Support",
+          "tracking": {
+            "evidence": "Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.",
+            "revised_eta": "2026-11-21T16:30:00-06:00",
+            "status": "delayed at transfer hub"
+          }
+        },
+        "parent_run_ids": [],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "run_type": "chain",
+        "start_time": "2026-12-02T20:42:57.296090Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      },
+      {
+        "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/00000000-0000-0000-30bd-6c1e4014e4c7?start_time=2026-12-02T20:42:57.296090Z",
+        "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45.20261202T204257296091Z00000000-0000-0000-30bd-6c1e4014e4c7",
+        "end_time": "2026-12-02T20:42:57.303114Z",
+        "extra": {
+          "metadata": {
+            "OTEL_SPAN_ID": "30bd6c1e4014e4c7",
+            "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+            "agent_name": "meridian-supervisor",
+            "case_id": "MX-2048",
+            "conversation_id": "mx-2048-review-2026-12-02",
+            "ls_run_depth": 1,
+            "otel.resource.deployment.environment.name": "course-capture",
+            "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+            "otel.resource.service.name": "meridian-exceptions-desk",
+            "otel.resource.service.version": "0.1.0",
+            "otel.resource.telemetry.sdk.language": "python",
+            "otel.resource.telemetry.sdk.name": "opentelemetry",
+            "otel.resource.telemetry.sdk.version": "1.45.3",
+            "otel.span.course.condition": "baseline",
+            "otel.span.course.prompt.version": "v1",
+            "otel.span.langfuse.observation.type": "agent",
+            "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+            "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+            "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+            "otel.span.langfuse.trace.tags": [
+              "course-06",
+              "mx-2048",
+              "baseline"
+            ],
+            "otel.span.langfuse.user.id": "meridian-ops-07"
+          }
+        },
+        "id": "00000000-0000-0000-30bd-6c1e4014e4c7",
+        "inputs": {},
+        "is_root": false,
+        "latency_seconds": 0.007024049758911133,
+        "metadata": {
+          "OTEL_SPAN_ID": "30bd6c1e4014e4c7",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "agent_name": "meridian-supervisor",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 1,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.type": "agent",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        },
+        "name": "invoke_agent meridian-supervisor",
+        "outputs": {},
+        "parent_run_ids": [
+          "f1ab785d-f974-eccc-7d50-e71f75686e45"
+        ],
+        "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+        "run_type": "chain",
+        "start_time": "2026-12-02T20:42:57.296090Z",
+        "status": "success",
+        "tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "thread_id": "mx-2048-review-2026-12-02",
+        "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+      }
+    ],
+    "root_retrieved": {
+      "app_path": "/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/f1ab785d-f974-eccc-7d50-e71f75686e45?start_time=2026-12-02T20:42:57.296090Z",
+      "dotted_order": "20261202T204257296091Zf1ab785d-f974-eccc-7d50-e71f75686e45",
+      "end_time": "2026-12-02T20:42:57.303114Z",
+      "extra": {
+        "metadata": {
+          "OTEL_SPAN_ID": "4dd84a785979e551",
+          "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+          "case_id": "MX-2048",
+          "conversation_id": "mx-2048-review-2026-12-02",
+          "ls_run_depth": 0,
+          "otel.resource.deployment.environment.name": "course-capture",
+          "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+          "otel.resource.service.name": "meridian-exceptions-desk",
+          "otel.resource.service.version": "0.1.0",
+          "otel.resource.telemetry.sdk.language": "python",
+          "otel.resource.telemetry.sdk.name": "opentelemetry",
+          "otel.resource.telemetry.sdk.version": "1.45.3",
+          "otel.span.case.id": "MX-2048",
+          "otel.span.course.condition": "baseline",
+          "otel.span.course.prompt.version": "v1",
+          "otel.span.langfuse.observation.input": "{\"case_id\": \"MX-2048\", \"customer_name\": \"Atlas Outdoor Supply\", \"summary\": \"A priority replenishment shipment reached the Dallas transfer hub 31 hours after its committed window. The receiving team needs a revised arrival estimate before tomorrow's store allocation meeting.\", \"business_impact\": \"Six regional stores are holding shelf space for winter inventory. The customer requested a service-credit review under the premium freight agreement.\"}",
+          "otel.span.langfuse.observation.output": "{\"case_id\": \"MX-2048\", \"tracking\": {\"status\": \"delayed at transfer hub\", \"revised_eta\": \"2026-11-21T16:30:00-06:00\", \"evidence\": \"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}, \"billing\": {\"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\", \"reason\": \"Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.\", \"requires_human_review\": true}, \"customer_update\": \"Subject: Update on shipment SHP-772904\\n\\nHello Atlas Outdoor Supply,\\n\\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\\n\\nWe’ll share any further updates as they become available.\\n\\nRegards,  \\nMeridian Logistics Support\"}",
+          "otel.span.langfuse.observation.type": "chain",
+          "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+          "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+          "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+          "otel.span.langfuse.trace.tags": [
+            "course-06",
+            "mx-2048",
+            "baseline"
+          ],
+          "otel.span.langfuse.user.id": "meridian-ops-07"
+        }
+      },
+      "id": "f1ab785d-f974-eccc-7d50-e71f75686e45",
+      "inputs": {
+        "business_impact": "Six regional stores are holding shelf space for winter inventory. The customer requested a service-credit review under the premium freight agreement.",
+        "case_id": "MX-2048",
+        "customer_name": "Atlas Outdoor Supply",
+        "summary": "A priority replenishment shipment reached the Dallas transfer hub 31 hours after its committed window. The receiving team needs a revised arrival estimate before tomorrow's store allocation meeting."
+      },
+      "is_root": true,
+      "latency_seconds": 0.007024049758911133,
+      "metadata": {
+        "OTEL_SPAN_ID": "4dd84a785979e551",
+        "OTEL_TRACE_ID": "f1ab785df974eccc7d50e71f75686e45",
+        "case_id": "MX-2048",
+        "conversation_id": "mx-2048-review-2026-12-02",
+        "ls_run_depth": 0,
+        "otel.resource.deployment.environment.name": "course-capture",
+        "otel.resource.service.instance.id": "96ca45c8-b105-4294-ad38-6fc061272eed",
+        "otel.resource.service.name": "meridian-exceptions-desk",
+        "otel.resource.service.version": "0.1.0",
+        "otel.resource.telemetry.sdk.language": "python",
+        "otel.resource.telemetry.sdk.name": "opentelemetry",
+        "otel.resource.telemetry.sdk.version": "1.45.3",
+        "otel.span.case.id": "MX-2048",
+        "otel.span.course.condition": "baseline",
+        "otel.span.course.prompt.version": "v1",
+        "otel.span.langfuse.observation.input": "{\"case_id\": \"MX-2048\", \"customer_name\": \"Atlas Outdoor Supply\", \"summary\": \"A priority replenishment shipment reached the Dallas transfer hub 31 hours after its committed window. The receiving team needs a revised arrival estimate before tomorrow's store allocation meeting.\", \"business_impact\": \"Six regional stores are holding shelf space for winter inventory. The customer requested a service-credit review under the premium freight agreement.\"}",
+        "otel.span.langfuse.observation.output": "{\"case_id\": \"MX-2048\", \"tracking\": {\"status\": \"delayed at transfer hub\", \"revised_eta\": \"2026-11-21T16:30:00-06:00\", \"evidence\": \"Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.\"}, \"billing\": {\"recommendation\": \"The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.\", \"reason\": \"Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.\", \"requires_human_review\": true}, \"customer_update\": \"Subject: Update on shipment SHP-772904\\n\\nHello Atlas Outdoor Supply,\\n\\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\\n\\nWe’ll share any further updates as they become available.\\n\\nRegards,  \\nMeridian Logistics Support\"}",
+        "otel.span.langfuse.observation.type": "chain",
+        "otel.span.langfuse.session.id": "mx-2048-review-2026-12-02",
+        "otel.span.langfuse.trace.metadata.case_id": "MX-2048",
+        "otel.span.langfuse.trace.name": "meridian.exception.resolve",
+        "otel.span.langfuse.trace.tags": [
+          "course-06",
+          "mx-2048",
+          "baseline"
+        ],
+        "otel.span.langfuse.user.id": "meridian-ops-07"
+      },
+      "name": "meridian.exception.resolve",
+      "outputs": {
+        "billing": {
+          "reason": "Invoice INV-7781 is paid, and the refund requested is USD 1,850. The supplied approval rule requires finance approval for any proposed credit above USD 1,500.",
+          "recommendation": "The requested USD 1,850 service credit qualifies for finance review because it exceeds the USD 1,500 approval threshold. It remains pending finance review and must not be posted by operations staff.",
+          "requires_human_review": true
+        },
+        "case_id": "MX-2048",
+        "customer_update": "Subject: Update on shipment SHP-772904\n\nHello Atlas Outdoor Supply,\n\nShipment SHP-772904 is delayed at the transfer hub. The revised estimated arrival is November 21, 2026, by 4:30 p.m. Central Time.\n\nWe’ll share any further updates as they become available.\n\nRegards,  \nMeridian Logistics Support",
+        "tracking": {
+          "evidence": "Canyon State Freight reports 31 hours of delay against the 18-hour Priority 18 transit commitment. Latest scan: trailer unloaded at Door 42 in Dallas, TX, at 2026-11-19T21:47:00Z.",
+          "revised_eta": "2026-11-21T16:30:00-06:00",
+          "status": "delayed at transfer hub"
+        }
+      },
+      "parent_run_ids": [],
+      "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
+      "run_type": "chain",
+      "start_time": "2026-12-02T20:42:57.296090Z",
+      "status": "success",
+      "tags": [
+        "course-06",
+        "mx-2048",
+        "baseline"
+      ],
+      "thread_id": "mx-2048-review-2026-12-02",
+      "trace_id": "f1ab785d-f974-eccc-7d50-e71f75686e45"
+    },
+    "routing": {
+      "agent_id": "meridian-exceptions",
+      "environment": "local",
+      "project_variable_present": false,
+      "schema_version": 1,
+      "session_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2"
+    },
+    "schema_version": 1,
+    "ui_url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/projects/p/01a2383d-f2ed-71fc-af4b-dbbc34cf13c2/trace/f1ab785d-f974-eccc-7d50-e71f75686e45/run/f1ab785d-f974-eccc-7d50-e71f75686e45?start_time=2026-12-02T20%3A42%3A57.296090%2B00%3A00"
+  },
+  "path": "artifacts/vendor-exports/langsmith/trace-v1.json",
+  "status": "captured"
 }

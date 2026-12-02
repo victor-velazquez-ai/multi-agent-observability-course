@@ -23,9 +23,94 @@
     }
   ],
   "vendor": {
-    "fabricated_ui": false,
-    "message": "No vendor export exists; the offline replay is shown and labeled.",
-    "status": "pending_vendor_credentials",
-    "vendor": "langfuse"
+    "export": {
+      "local_to_langfuse_version": {
+        "v1": 1,
+        "v2": 2,
+        "v3": 3
+      },
+      "project": {
+        "id": "cmx6ia4vh02dxad0jfi1hlz9f",
+        "name": "curso-ai-engineering"
+      },
+      "prompt_name": "meridian-billing-specialist",
+      "schema_version": 1,
+      "versions": [
+        {
+          "commitMessage": "OBS-INC-001 v1",
+          "config": {
+            "course_local_version": "v1",
+            "source_sha256": "19d9ddca94be8f8ca50eade7416c83011fa6a4c298ffcbde0068214c0e926147"
+          },
+          "createdAt": "2026-12-02T20:04:46.358Z",
+          "createdBy": "API",
+          "id": "ef5d9544-2f99-4d87-9f3a-66f4c7881dd9",
+          "isActive": false,
+          "labels": [],
+          "name": "meridian-billing-specialist",
+          "projectId": "cmx6ia4vh02dxad0jfi1hlz9f",
+          "prompt": "You are Meridian Logistics' billing specialist. Use only the compact billing facts supplied by the coordinator. Explain whether the requested service credit qualifies for finance review. Never say that a credit was issued. Return JSON with recommendation, reason, and requires_human_review.\n\nBilling facts:\n{billing_context}\n\n",
+          "resolutionGraph": null,
+          "tags": [
+            "course-06",
+            "OBS-INC-001"
+          ],
+          "type": "text",
+          "updatedAt": "2026-12-02T20:04:46.498Z",
+          "version": 1
+        },
+        {
+          "commitMessage": "OBS-INC-001 v2",
+          "config": {
+            "course_local_version": "v2",
+            "source_sha256": "8d9ae7413c0925bb4179ca8ccd9f1cdf226f138c8a7bbca5c3774ac8b5944e16"
+          },
+          "createdAt": "2026-12-02T20:04:46.498Z",
+          "createdBy": "API",
+          "id": "9f30dbff-0d75-427b-bb13-192898524f9d",
+          "isActive": false,
+          "labels": [],
+          "name": "meridian-billing-specialist",
+          "projectId": "cmx6ia4vh02dxad0jfi1hlz9f",
+          "prompt": "You are Meridian Logistics' billing specialist. Review the exception history below and explain whether the requested service credit qualifies for finance review. Never say that a credit was issued. Return JSON with recommendation, reason, and requires_human_review.\n\nComplete case history included in system instructions:\n{full_timeline}\n\nBilling facts and complete case history included again in user context:\n{billing_context}\n{full_timeline}\n\n",
+          "resolutionGraph": null,
+          "tags": [
+            "course-06",
+            "OBS-INC-001"
+          ],
+          "type": "text",
+          "updatedAt": "2026-12-02T20:04:46.642Z",
+          "version": 2
+        },
+        {
+          "commitMessage": "OBS-INC-001 v3",
+          "config": {
+            "course_local_version": "v3",
+            "source_sha256": "c09bca9ab85d7cc085b2402263e1d96490620ef77c740198e3bcd8c75c479853"
+          },
+          "createdAt": "2026-12-02T20:04:46.642Z",
+          "createdBy": "API",
+          "id": "55962683-8b40-49cf-88aa-a072929e4dd4",
+          "isActive": true,
+          "labels": [
+            "production",
+            "latest"
+          ],
+          "name": "meridian-billing-specialist",
+          "projectId": "cmx6ia4vh02dxad0jfi1hlz9f",
+          "prompt": "You are Meridian Logistics' billing specialist. Use the compact billing facts supplied by the coordinator. Explain whether the requested service credit qualifies for finance review, citing the governing approval rule. Never say that a credit was issued. Return JSON with recommendation, reason, and requires_human_review.\n\nBilling facts:\n{billing_context}\n\n",
+          "resolutionGraph": null,
+          "tags": [
+            "course-06",
+            "OBS-INC-001"
+          ],
+          "type": "text",
+          "updatedAt": "2026-12-02T20:04:46.642Z",
+          "version": 3
+        }
+      ]
+    },
+    "path": "artifacts/vendor-exports/langfuse/prompts.json",
+    "status": "captured"
   }
 }

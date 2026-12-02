@@ -16,7 +16,7 @@ $env:UV_CACHE_DIR = Join-Path $repo ".cache\uv"
 
 function Import-KeyFile([string]$path, [string]$singleName = "") {
     if (-not (Test-Path -LiteralPath $path)) { throw "Falta el archivo local requerido: $path" }
-    $lines = Get-Content -LiteralPath $path
+    $lines = @(Get-Content -LiteralPath $path)
     if ($singleName -and $lines.Count -eq 1 -and $lines[0] -notmatch '=') {
         [Environment]::SetEnvironmentVariable($singleName, $lines[0].Trim(), "Process")
         return

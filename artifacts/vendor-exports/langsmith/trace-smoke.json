@@ -31,6 +31,7 @@
         }
       },
       "id": "b2af8fc8-8705-525e-052c-d4bd688f76aa",
+      "inputs": {},
       "is_root": true,
       "latency_seconds": 0.0,
       "metadata": {
@@ -56,6 +57,7 @@
         "otel.span.langfuse.user.id": "meridian-ops-07"
       },
       "name": "meridian.otel.smoke",
+      "outputs": {},
       "parent_run_ids": [],
       "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
       "run_type": "chain",
@@ -99,6 +101,7 @@
         }
       },
       "id": "00000000-0000-0000-6b6b-8a602237e3fa",
+      "inputs": {},
       "is_root": false,
       "latency_seconds": 0.0,
       "metadata": {
@@ -124,6 +127,7 @@
         "otel.span.langfuse.user.id": "meridian-ops-07"
       },
       "name": "verify_export_contract",
+      "outputs": {},
       "parent_run_ids": [
         "b2af8fc8-8705-525e-052c-d4bd688f76aa"
       ],
@@ -167,6 +171,7 @@
       }
     },
     "id": "b2af8fc8-8705-525e-052c-d4bd688f76aa",
+    "inputs": {},
     "is_root": true,
     "latency_seconds": 0.0,
     "metadata": {
@@ -192,6 +197,7 @@
       "otel.span.langfuse.user.id": "meridian-ops-07"
     },
     "name": "meridian.otel.smoke",
+    "outputs": {},
     "parent_run_ids": [],
     "project_id": "01a2383d-f2ed-71fc-af4b-dbbc34cf13c2",
     "run_type": "chain",

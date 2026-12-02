@@ -1,3 +1,3 @@
 [obs-3-5] evidencia calculada
-score=0 trace_id=4f42532d494e432d3030312d4d582048
-vendor=pending_vendor_credentials
+score=0 trace_id=4c025399bd86ab8fc9443a1172fc94ba
+vendor=captured

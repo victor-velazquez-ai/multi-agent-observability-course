@@ -6,19 +6,24 @@
       "sha256": "4ba2aa9aee92c08193f855015ab30fbe366229418bc3fed0beae0c0404ed2ee4"
     },
     {
-      "bytes": 177,
+      "bytes": 981,
       "path": "langfuse-score-export.json",
-      "sha256": "790279615ad109d795d991075fd69320da34a6703fc5181a9e0265299b6086ec"
+      "sha256": "1cd706e4d3abfee56835fd2400a0d86883a4a323daca5fbde1f4e9e381495a3e"
     },
     {
-      "bytes": 1650,
+      "bytes": 174620,
+      "path": "langfuse-score.png",
+      "sha256": "8c0dc809f5f82aa6cf73aa8326b769e1c7293aa7fcbb733d5e060bf77e6b3efc"
+    },
+    {
+      "bytes": 1777,
       "path": "run.json",
-      "sha256": "8aa71d4e372fedc17f3395f229ae0d863450f67e8860ea705cba59e723af68e8"
+      "sha256": "8078d4704337c9c3e0a69c96a07a14abfc023a22284160685925df3defb5c6b9"
     },
     {
       "bytes": 246,
       "path": "score.json",
-      "sha256": "4c66bae655495c5ee86626c559ed408e7c486ed3593c6209efe4ababd37d8e51"
+      "sha256": "6eb0034b3a2273d98acd120365c5ed3ba44d2a811b7870d3da80c43bd3c1b877"
     },
     {
       "bytes": 0,
@@ -26,11 +31,11 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 114,
+      "bytes": 96,
       "path": "stdout.txt",
-      "sha256": "6e07c504715cc6264e22c4b746354705cfdfa32ec952e0d68756544e0fcf75cb"
+      "sha256": "ad2303bf8ee8972e8b8258b469f0f4d07b592e6e9a46825c9a31090f7b259a4c"
     }
   ],
-  "package_sha256": "b466962ae21f3b7e176bbf312645b22a8a235ddfd2e41e7e8dc0d0db03974296",
+  "package_sha256": "33c3f8f2e1d692871d56e8faaa72986b4cd43486eacd1f5245d47afa3b0cf6bd",
   "schema_version": 1
 }
