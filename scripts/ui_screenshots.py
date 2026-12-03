@@ -1,8 +1,14 @@
-"""Captura UIs reales con Edge instalado; no descarga navegador ni driver."""
+"""Captura UIs reales con Edge instalado; no descarga navegador ni driver.
+
+Herramienta del autor: necesita un perfil de Edge con sesión iniciada en Langfuse y
+LangSmith (COURSE_EDGE_PROFILE) y las trazas live de su cuenta. COURSE_EDGE cambia
+la ruta del ejecutable de Edge.
+"""
 
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -11,8 +17,10 @@ from urllib.parse import urlparse
 from obs_course.config import ARTIFACTS_ROOT, PROJECT_ROOT, VIDEO_ASSETS_ROOT
 from obs_course.manifests import build_file_manifest, write_json
 
-EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
-PROFILE = Path(r"C:\Users\rotci\Documents\AI\_edge-profile-cursos")
+EDGE = Path(
+    os.getenv("COURSE_EDGE") or r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+)
+PROFILE = Path(os.getenv("COURSE_EDGE_PROFILE") or ".")
 ALLOWED_HOSTS = {"us.cloud.langfuse.com", "smith.langchain.com"}
 
 
@@ -24,6 +32,11 @@ def main() -> None:
     args = parser.parse_args()
     if not EDGE.exists():
         raise SystemExit(f"Edge instalado no encontrado: {EDGE}")
+    if not os.getenv("COURSE_EDGE_PROFILE"):
+        raise SystemExit(
+            "Define COURSE_EDGE_PROFILE con un perfil de Edge que ya tenga sesión "
+            "en Langfuse y LangSmith."
+        )
     source = ARTIFACTS_ROOT / "vendor-exports" / "trace-urls.json"
     if not source.exists():
         raise SystemExit("Falta artifacts/vendor-exports/trace-urls.json")
@@ -57,6 +70,8 @@ def main() -> None:
     for lesson_id in sorted(changed_lessons):
         capture = ARTIFACTS_ROOT / "captures" / lesson_id
         write_json(capture / "manifest.json", build_file_manifest(capture))
+        if VIDEO_ASSETS_ROOT is None:
+            continue
         mirror = VIDEO_ASSETS_ROOT / lesson_id
         if mirror.exists():
             shutil.rmtree(mirror)

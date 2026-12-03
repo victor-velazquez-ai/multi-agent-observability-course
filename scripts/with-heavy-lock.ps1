@@ -6,8 +6,13 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$lockPath = "C:\Users\rotci\Documents\AI\_locks\heavy.lock"
-$minimumMb = 4000
+# Candado dentro del clon (.cache/, ignorado por git). COURSE_HEAVY_LOCK lo comparte
+# entre repos de la misma máquina y activa la espera de 4,000 MB de memoria libre.
+$lockPath = if ($env:COURSE_HEAVY_LOCK) { $env:COURSE_HEAVY_LOCK } else {
+    Join-Path (Split-Path -Parent $PSScriptRoot) ".cache/heavy.lock"
+}
+$minimumMb = if ($env:COURSE_HEAVY_LOCK) { 4000 } else { 0 }
+New-Item -ItemType Directory -Force -Path (Split-Path -Parent $lockPath) | Out-Null
 $staleMinutes = 30
 $handle = $null
 
@@ -42,12 +47,14 @@ $writer.WriteLine((@{
 $writer.Flush()
 
 try {
-    Add-Type -AssemblyName Microsoft.VisualBasic
-    do {
-        $computer = [Microsoft.VisualBasic.Devices.ComputerInfo]::new()
-        $availableMb = [math]::Round($computer.AvailablePhysicalMemory / 1MB, 0)
-        if ($availableMb -lt $minimumMb) { Start-Sleep -Seconds 15 }
-    } while ($availableMb -lt $minimumMb)
+    if ($minimumMb -gt 0) {
+        Add-Type -AssemblyName Microsoft.VisualBasic
+        do {
+            $computer = [Microsoft.VisualBasic.Devices.ComputerInfo]::new()
+            $availableMb = [math]::Round($computer.AvailablePhysicalMemory / 1MB, 0)
+            if ($availableMb -lt $minimumMb) { Start-Sleep -Seconds 15 }
+        } while ($availableMb -lt $minimumMb)
+    }
 
     & $Executable @CommandArgs
     $processExit = $LASTEXITCODE

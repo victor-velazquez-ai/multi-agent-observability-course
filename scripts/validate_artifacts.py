@@ -174,11 +174,11 @@ def main() -> None:
                 errors.append(f"vendor export: posible secreto en {path.relative_to(ROOT)}")
             if USER_PATH.search(text):
                 errors.append(f"vendor export: ruta de usuario en {path.relative_to(ROOT)}")
-    index_path = (
-        ROOT.parent / "AI-academy-n-coach" / "video-studio" / "assets" / "obs-es" / "INDEX.md"
-    )
-    if not index_path.exists():
-        errors.append("falta video-studio/assets/obs-es/INDEX.md")
+    # El espejo editorial es opcional: solo se valida si COURSE_STUDIO_ASSETS existe.
+    from obs_course.config import VIDEO_ASSETS_ROOT
+
+    if VIDEO_ASSETS_ROOT is not None and not (VIDEO_ASSETS_ROOT / "INDEX.md").exists():
+        errors.append(f"falta {VIDEO_ASSETS_ROOT / 'INDEX.md'} (COURSE_STUDIO_ASSETS)")
     if errors:
         raise SystemExit("\n".join(errors))
     print("17 capturas, hashes, congelación y redacción válidos.")

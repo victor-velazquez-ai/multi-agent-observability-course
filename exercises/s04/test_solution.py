@@ -1,4 +1,7 @@
-from .solution import select_environment
+from exercises.impl import load
+
+# exercise.py por defecto; EXERCISE_IMPL=solution prueba la referencia.
+impl = load(__package__)
 
 
 def test_solution() -> None:
@@ -6,4 +9,4 @@ def test_solution() -> None:
         {"agent_id": "meridian-exceptions", "environment": "local"},
         {"agent_id": "other", "environment": "local"},
     ]
-    assert len(select_environment(rows, "meridian-exceptions", "local")) == 1
+    assert len(impl.select_environment(rows, "meridian-exceptions", "local")) == 1

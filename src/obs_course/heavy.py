@@ -13,9 +13,11 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-from .config import MACHINE_HEAVY_LOCK, available_memory_mb
+from .config import MACHINE_HEAVY_LOCK, SHARED_HEAVY_LOCK, available_memory_mb
 
-MINIMUM_AVAILABLE_MB = 4000.0
+# La puerta de memoria protege la máquina compartida de producción; en un clon local
+# (sin COURSE_HEAVY_LOCK) las demos offline no esperan memoria libre.
+MINIMUM_AVAILABLE_MB = 4000.0 if SHARED_HEAVY_LOCK else 0.0
 STALE_SECONDS = 30 * 60
 
 
@@ -71,7 +73,8 @@ def heavy_lock(
     thread = threading.Thread(target=heartbeat, daemon=True)
     thread.start()
     try:
-        while True:
+        available = available_memory_mb()
+        while minimum_available_mb > 0:
             available = available_memory_mb()
             if available >= minimum_available_mb:
                 break

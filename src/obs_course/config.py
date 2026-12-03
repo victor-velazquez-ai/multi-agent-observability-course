@@ -12,9 +12,21 @@ ARTIFACTS_ROOT = PROJECT_ROOT / "artifacts"
 COORD_ROOT = PROJECT_ROOT / ".coord"
 CACHE_ROOT = PROJECT_ROOT / ".cache"
 INCIDENT_ROOT = PROJECT_ROOT / "incident" / "OBS-INC-001"
-WORKSPACE_ROOT = PROJECT_ROOT.parent / "AI-academy-n-coach"
-VIDEO_ASSETS_ROOT = WORKSPACE_ROOT / "video-studio" / "assets" / "obs-es"
-MACHINE_HEAVY_LOCK = PROJECT_ROOT.parent / "_locks" / "heavy.lock"
+
+
+def _optional_path(name: str) -> Path | None:
+    value = os.getenv(name, "").strip()
+    return Path(value).expanduser() if value else None
+
+
+# Espejo editorial del estudio de video: solo existe si COURSE_STUDIO_ASSETS apunta a
+# esa carpeta. Sin la variable, las capturas quedan únicamente dentro del repo.
+VIDEO_ASSETS_ROOT = _optional_path("COURSE_STUDIO_ASSETS")
+# Candado de operaciones pesadas. Por defecto vive dentro del clon (.cache/, ignorado
+# por git); COURSE_HEAVY_LOCK lo comparte entre repos de una misma máquina y además
+# activa la espera de 4,000 MB de memoria libre.
+SHARED_HEAVY_LOCK = _optional_path("COURSE_HEAVY_LOCK")
+MACHINE_HEAVY_LOCK = SHARED_HEAVY_LOCK or CACHE_ROOT / "heavy.lock"
 
 OPENAI_CHAT_MODEL = "gpt-6-luna"
 COURSE_HARD_CAP_USD = 0.50

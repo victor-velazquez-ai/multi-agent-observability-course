@@ -93,7 +93,7 @@ def write_capture_package(
         else:
             write_json(output, value)
     write_json(target / "manifest.json", build_file_manifest(target))
-    if mirror:
+    if mirror and VIDEO_ASSETS_ROOT is not None:
         destination = VIDEO_ASSETS_ROOT / lesson_id
         if destination.parent.resolve() != VIDEO_ASSETS_ROOT.resolve():
             raise ValueError(f"Destino de espejo fuera de assets: {destination}")

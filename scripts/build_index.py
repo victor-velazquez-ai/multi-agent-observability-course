@@ -10,6 +10,9 @@ from obs_course.config import PROJECT_ROOT, VIDEO_ASSETS_ROOT
 
 
 def main() -> None:
+    if VIDEO_ASSETS_ROOT is None:
+        # Sin COURSE_STUDIO_ASSETS no hay espejo editorial que indexar.
+        return
     lines = [
         "# Capturas de Observabilidad — curso 06",
         "",
